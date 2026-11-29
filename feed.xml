@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Sat, 28 Nov 2026 06:44:27 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:53:21 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,43 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Sonntag, 29. November 2026</title>
+      <description>Schanis Morgenüberblick für Sonntag, 29. November 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale: Mittagsjournal (28.11.2026), transkribiert (28.11.2026, 13:11 CET) https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-28112026
+- ORF.at: Politikerbezüge; Spanien-Wahl; Israel Eisenkot/Netanjahu; Tirana; Erdbeben Los Angeles; Kongo Kobalt (Schlagzeile) (abgerufen 29.11.2026, ca. 06:45 CET) https://orf.at
+- Der Standard – Thema des Tages: keine neue Folge seit 28.11. (–) https://themadestages.podigee.io/feed/mp3
+- Alles auf Aktien: Schluss mit teuren Fehlern: Das perfekte Depot für jedes Alter (Beschreibung) (29.11.2026, 04:45 CET) https://allesaufaktien.podigee.io/1763-schluss-mit-teuren-fehlern-die-perfekten-depots-fur-jedes-alter
+- Ohne Aktien wird's schwer: keine neue Folge seit 28.11. (–) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine Folge im Zeitfenster (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update / kurz informiert: keine neue Folge seit 27.11. (–) https://kiupdate.podigee.io/feed/mp3
+- 404 Media Podcast: keine Folge im Zeitfenster (–) https://feeds.megaphone.fm/TBIEA2761282490
+- Hard Fork (NYT): How A.I. Is Transforming Mathematics (Beschreibung) (27.11.2026, 12:00 CET) https://www.nytimes.com/column/hard-fork
+- Open-Meteo: Bad Ischl (aktuell + 3 Tage), Bellevue WA (3 Tage) (abgerufen 29.11.2026, 06:45 CET) https://api.open-meteo.com</description>
+      <itunes:summary>Schanis Morgenüberblick für Sonntag, 29. November 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale: Mittagsjournal (28.11.2026), transkribiert (28.11.2026, 13:11 CET) https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-28112026
+- ORF.at: Politikerbezüge; Spanien-Wahl; Israel Eisenkot/Netanjahu; Tirana; Erdbeben Los Angeles; Kongo Kobalt (Schlagzeile) (abgerufen 29.11.2026, ca. 06:45 CET) https://orf.at
+- Der Standard – Thema des Tages: keine neue Folge seit 28.11. (–) https://themadestages.podigee.io/feed/mp3
+- Alles auf Aktien: Schluss mit teuren Fehlern: Das perfekte Depot für jedes Alter (Beschreibung) (29.11.2026, 04:45 CET) https://allesaufaktien.podigee.io/1763-schluss-mit-teuren-fehlern-die-perfekten-depots-fur-jedes-alter
+- Ohne Aktien wird's schwer: keine neue Folge seit 28.11. (–) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine Folge im Zeitfenster (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update / kurz informiert: keine neue Folge seit 27.11. (–) https://kiupdate.podigee.io/feed/mp3
+- 404 Media Podcast: keine Folge im Zeitfenster (–) https://feeds.megaphone.fm/TBIEA2761282490
+- Hard Fork (NYT): How A.I. Is Transforming Mathematics (Beschreibung) (27.11.2026, 12:00 CET) https://www.nytimes.com/column/hard-fork
+- Open-Meteo: Bad Ischl (aktuell + 3 Tage), Bellevue WA (3 Tage) (abgerufen 29.11.2026, 06:45 CET) https://api.open-meteo.com</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-11-29.mp3" length="2974688" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>297</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Samstag, 28. November 2026</title>
       <description>Schanis Morgenüberblick für Samstag, 28. November 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
