@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Sun, 29 Nov 2026 06:53:21 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:57:16 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,57 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Montag, 30. November 2026</title>
+      <description>Schanis Morgenüberblick für Montag, 30. November 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (30.11.2026), erste 15 min transkribiert (30.11.2026, 06:19 MEZ) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-30112026
+- ZIB2-Podcast (ORF): Zu Gast: Wolfgang Urbantschitsch, Energieexperte, WU Wien (Beschreibung) (29.11.2026, 22:13 MEZ) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-wolfgang-urbantschitsch-energieexperte-wirtschaftsuniversitaet-wien
+- Der Standard – Thema des Tages: Wir rasen auf den größten Crash der Menschheit zu – Ulrike Herrmann (Beschreibung) (30.11.2026, 05:30 MEZ) https://themadestages.podigee.io/1978-wir-rasen-auf-den-grossten-crash-der-menschheit-zu-ulrike-herrmann
+- Alles auf Aktien (WELT): Tech-Fonds ohne Badehose und die Notgroschen-Formel (Beschreibung) (30.11.2026, 04:45 MEZ) https://allesaufaktien.podigee.io/1764-tech-fonds-ohne-badehose-und-die-notgroschen-formel
+- Ohne Aktien wird's schwer: Rheinmetall senkt Ziele. KI-Comeback, Sammelkarten-Aktie, AmEx macht Sport &amp; Palantir in Polen (Beschreibung) (30.11.2026, 03:00 MEZ) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: „Wenn du zu den 0,01% gehörst, dann denkst du keine Sekunde daran, in Europa zu bleiben“ (Beschreibung) (30.11.2026, 05:00 MEZ) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: KI-Update kompakt: Verbraucherschutz, Humanity's First Exam, Siri-Werbung, Gaming (Beschreibung + Begleitartikel) (30.11.2026, 15:00 MEZ (06:00 PST)) https://kiupdate.podigee.io/692-30-11-2026 (Begleitartikel https://heise.de/-11539087)
+- heise kurz informiert: Kurz informiert 30.11.2026 – früh (30.11.2026, 05:30 MEZ) https://kurzinformiert.podigee.io/3042-kurz-informiert-30-11-2026-fruh (heise.de/-11541610, heise.de/-11541212)
+- heise kurz informiert: Kurz informiert 30.11.2026 – spät (30.11.2026, 15:00 MEZ (06:00 PST)) https://kurzinformiert.podigee.io/3043-kurz-informiert-30-11-2026-spat (heise.de/-11541964, heise.de/-11541650)
+- The 404 Media Podcast: How AI Is Changing Cybersecurity and Breaking Everything (Beschreibung) (30.11.2026, 03:00 PST) https://feeds.megaphone.fm/TBIEA2761282490
+- National Weather Service (Seattle): Vorhersage Bellevue WA, Gitterpunkt SEW 129,67 (°F in °C umgerechnet) (Stand 29.11.2026, 23:42 PST) https://api.weather.gov/gridpoints/SEW/129,67/forecast
+- Open-Meteo: Bellevue WA (Gegencheck 7,8–11,6 °C, 11,6 mm) und Bad Ischl (30.11./1.12.) (abgerufen 30.11.2026, ca. 06:45 PST) https://api.open-meteo.com
+- KING 5: SeaTac city council pauses SEA Airport expansion permits for six months (29.11.2026, 09:10 PST) https://www.king5.com/article/news/community/transportation/seatac-pauses-airport-expansion-permits-for-six-months/281-6b494dca-cc33-4ac2-90a4-62d49546362d
+- MyNorthwest (KIRO Newsradio): No tsunami risk for Washington coast after magnitude 7.4 earthquake off Alaska (29.11.2026, 21:05 PST) https://mynorthwest.com/local/tsunami-earthquake-alaska/4306072
+- KING 5: No threat to public in Washington after coastal tsunami sirens activated (29.11.2026, 22:00 PST) https://www.king5.com/article/tech/science/environment/no-threat-to-public-in-washington-after-coastal-tsunami-sirens-activated/281-589b3354-75b4-4c57-816a-7f988aeb317a
+- GeekWire: Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets (30.11.2026, 00:04 PST) https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/
+- KING 5: Seahawks lose 20-17 to the 49ers at Levi's Stadium (30.11.2026, 06:23 PST) https://www.king5.com/article/sports/nfl/seahawks/seahawks-lose-17-20-to-the-49ers-at-levis-stadium/281-de82281e-24fc-4480-9f8e-7ee247dedb7e</description>
+      <itunes:summary>Schanis Morgenüberblick für Montag, 30. November 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (30.11.2026), erste 15 min transkribiert (30.11.2026, 06:19 MEZ) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-30112026
+- ZIB2-Podcast (ORF): Zu Gast: Wolfgang Urbantschitsch, Energieexperte, WU Wien (Beschreibung) (29.11.2026, 22:13 MEZ) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-wolfgang-urbantschitsch-energieexperte-wirtschaftsuniversitaet-wien
+- Der Standard – Thema des Tages: Wir rasen auf den größten Crash der Menschheit zu – Ulrike Herrmann (Beschreibung) (30.11.2026, 05:30 MEZ) https://themadestages.podigee.io/1978-wir-rasen-auf-den-grossten-crash-der-menschheit-zu-ulrike-herrmann
+- Alles auf Aktien (WELT): Tech-Fonds ohne Badehose und die Notgroschen-Formel (Beschreibung) (30.11.2026, 04:45 MEZ) https://allesaufaktien.podigee.io/1764-tech-fonds-ohne-badehose-und-die-notgroschen-formel
+- Ohne Aktien wird's schwer: Rheinmetall senkt Ziele. KI-Comeback, Sammelkarten-Aktie, AmEx macht Sport &amp; Palantir in Polen (Beschreibung) (30.11.2026, 03:00 MEZ) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: „Wenn du zu den 0,01% gehörst, dann denkst du keine Sekunde daran, in Europa zu bleiben“ (Beschreibung) (30.11.2026, 05:00 MEZ) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: KI-Update kompakt: Verbraucherschutz, Humanity's First Exam, Siri-Werbung, Gaming (Beschreibung + Begleitartikel) (30.11.2026, 15:00 MEZ (06:00 PST)) https://kiupdate.podigee.io/692-30-11-2026 (Begleitartikel https://heise.de/-11539087)
+- heise kurz informiert: Kurz informiert 30.11.2026 – früh (30.11.2026, 05:30 MEZ) https://kurzinformiert.podigee.io/3042-kurz-informiert-30-11-2026-fruh (heise.de/-11541610, heise.de/-11541212)
+- heise kurz informiert: Kurz informiert 30.11.2026 – spät (30.11.2026, 15:00 MEZ (06:00 PST)) https://kurzinformiert.podigee.io/3043-kurz-informiert-30-11-2026-spat (heise.de/-11541964, heise.de/-11541650)
+- The 404 Media Podcast: How AI Is Changing Cybersecurity and Breaking Everything (Beschreibung) (30.11.2026, 03:00 PST) https://feeds.megaphone.fm/TBIEA2761282490
+- National Weather Service (Seattle): Vorhersage Bellevue WA, Gitterpunkt SEW 129,67 (°F in °C umgerechnet) (Stand 29.11.2026, 23:42 PST) https://api.weather.gov/gridpoints/SEW/129,67/forecast
+- Open-Meteo: Bellevue WA (Gegencheck 7,8–11,6 °C, 11,6 mm) und Bad Ischl (30.11./1.12.) (abgerufen 30.11.2026, ca. 06:45 PST) https://api.open-meteo.com
+- KING 5: SeaTac city council pauses SEA Airport expansion permits for six months (29.11.2026, 09:10 PST) https://www.king5.com/article/news/community/transportation/seatac-pauses-airport-expansion-permits-for-six-months/281-6b494dca-cc33-4ac2-90a4-62d49546362d
+- MyNorthwest (KIRO Newsradio): No tsunami risk for Washington coast after magnitude 7.4 earthquake off Alaska (29.11.2026, 21:05 PST) https://mynorthwest.com/local/tsunami-earthquake-alaska/4306072
+- KING 5: No threat to public in Washington after coastal tsunami sirens activated (29.11.2026, 22:00 PST) https://www.king5.com/article/tech/science/environment/no-threat-to-public-in-washington-after-coastal-tsunami-sirens-activated/281-589b3354-75b4-4c57-816a-7f988aeb317a
+- GeekWire: Amazon takes on Microsoft 365 and Google Docs with its own AI-native docs, slides and spreadsheets (30.11.2026, 00:04 PST) https://www.geekwire.com/2026/amazon-takes-on-microsoft-365-and-google-docs-with-its-own-ai-native-docs-spreadsheets-and-slides/
+- KING 5: Seahawks lose 20-17 to the 49ers at Levi's Stadium (30.11.2026, 06:23 PST) https://www.king5.com/article/sports/nfl/seahawks/seahawks-lose-17-20-to-the-49ers-at-levis-stadium/281-de82281e-24fc-4480-9f8e-7ee247dedb7e</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-11-30.mp3" length="4183374" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>418</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Sonntag, 29. November 2026</title>
       <description>Schanis Morgenüberblick für Sonntag, 29. November 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
