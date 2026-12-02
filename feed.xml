@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:43:20 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:41:48 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,53 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Mittwoch, 2. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Mittwoch, 2. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (02.12.2026), transkribiert (lückenhaft) (02.12.2026, 06:18 MEZ) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-02122026
+- ZIB2-Podcast (ORF): Zu Gast: Anna-Maria Wukovits (Beschreibung) (01.12.2026, 22:33 MEZ) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-anna-maria-wukovits-vizepraesidentin-der-vereinigung-oesterreichischer-staatsanwaeltinnen
+- Der Standard – Thema des Tages: Plant Russland einen Atomschlag im All? – Juliana Süß (Beschreibung) (02.12.2026, 05:30 MEZ) https://themadestages.podigee.io/1980-plant-russland-einen-atomschlag-im-all-juliana-suss
+- Alles auf Aktien (WELT): Warren Buffetts 70-Millionen-Vermächtnis und der Zins mit 4 Haken (erste 10 min transkribiert + Beschreibung) (02.12.2026, 04:45 MEZ) https://allesaufaktien.podigee.io/1766-warren-buffetts-70-millionen-vermachtnis-und-der-zins-mit-4-haken
+- Ohne Aktien wird's schwer: LNG-Tank-Monopol &amp; Parfüm-Highperformer … Ford schließt. (Beschreibung) (02.12.2026, 03:00 MEZ) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge im 48-h-Fenster (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: KI-Update kompakt: Kryptografie, Kanada, Siri AI, europäische KI-Chips (Begleitartikel) (02.12.2026, 15:00 MEZ) https://heise.de/-11544608
+- heise kurz informiert: Kurz informiert 02.12.2026 – früh / – spät (02.12.2026, 05:30 / 15:00 MEZ) https://kurzinformiert.podigee.io/3047-kurz-informiert-02-12-2026-spat
+- heise online: Artikel -11545201 (Huang), -11545275 (Kanada), -11545227 (Roboter), -11544556 (dm), -11545285 (Spritdeckel), -11544340 (Ford) (01./02.12.2026) https://heise.de/-11545201
+- The 404 Media Podcast: Government Malware Was on Apple’s App Store for Months (Beschreibung) (02.12.2026, 12:00 MEZ) https://feeds.megaphone.fm/TBIEA2761282490
+- National Weather Service: Forecast Bellevue WA, Stand 01.12.2026 22:27 PST (abgerufen 02.12.2026 ca. 06:45 PST) https://forecast.weather.gov/MapClick.php?lat=47.61&amp;lon=-122.20
+- Open-Meteo: Bellevue WA, aktuell 6 °C (abgerufen 02.12.2026 ca. 06:45 PST) https://api.open-meteo.com
+- MyNorthwest (KIRO 7): Sea-Tac Airport increasing parking rates on Jan. 1 (02.12.2026, 05:20 PST) https://mynorthwest.com/local/sea-tac-airport-parking-rates/4307096
+- MyNorthwest (KIRO 7): Washington task force releases 12 recommendations to prevent mass violence (02.12.2026, 05:16 PST) https://mynorthwest.com/crime-blotter/wa-mass-violence-task-force/4307094
+- KING 5: Harborview researchers propose nighttime e-scooter curfew (Schlagzeile Local-Seite) (abgerufen 02.12.2026) https://www.king5.com/local</description>
+      <itunes:summary>Schanis Morgenüberblick für Mittwoch, 2. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (02.12.2026), transkribiert (lückenhaft) (02.12.2026, 06:18 MEZ) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-02122026
+- ZIB2-Podcast (ORF): Zu Gast: Anna-Maria Wukovits (Beschreibung) (01.12.2026, 22:33 MEZ) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-anna-maria-wukovits-vizepraesidentin-der-vereinigung-oesterreichischer-staatsanwaeltinnen
+- Der Standard – Thema des Tages: Plant Russland einen Atomschlag im All? – Juliana Süß (Beschreibung) (02.12.2026, 05:30 MEZ) https://themadestages.podigee.io/1980-plant-russland-einen-atomschlag-im-all-juliana-suss
+- Alles auf Aktien (WELT): Warren Buffetts 70-Millionen-Vermächtnis und der Zins mit 4 Haken (erste 10 min transkribiert + Beschreibung) (02.12.2026, 04:45 MEZ) https://allesaufaktien.podigee.io/1766-warren-buffetts-70-millionen-vermachtnis-und-der-zins-mit-4-haken
+- Ohne Aktien wird's schwer: LNG-Tank-Monopol &amp; Parfüm-Highperformer … Ford schließt. (Beschreibung) (02.12.2026, 03:00 MEZ) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge im 48-h-Fenster (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: KI-Update kompakt: Kryptografie, Kanada, Siri AI, europäische KI-Chips (Begleitartikel) (02.12.2026, 15:00 MEZ) https://heise.de/-11544608
+- heise kurz informiert: Kurz informiert 02.12.2026 – früh / – spät (02.12.2026, 05:30 / 15:00 MEZ) https://kurzinformiert.podigee.io/3047-kurz-informiert-02-12-2026-spat
+- heise online: Artikel -11545201 (Huang), -11545275 (Kanada), -11545227 (Roboter), -11544556 (dm), -11545285 (Spritdeckel), -11544340 (Ford) (01./02.12.2026) https://heise.de/-11545201
+- The 404 Media Podcast: Government Malware Was on Apple’s App Store for Months (Beschreibung) (02.12.2026, 12:00 MEZ) https://feeds.megaphone.fm/TBIEA2761282490
+- National Weather Service: Forecast Bellevue WA, Stand 01.12.2026 22:27 PST (abgerufen 02.12.2026 ca. 06:45 PST) https://forecast.weather.gov/MapClick.php?lat=47.61&amp;lon=-122.20
+- Open-Meteo: Bellevue WA, aktuell 6 °C (abgerufen 02.12.2026 ca. 06:45 PST) https://api.open-meteo.com
+- MyNorthwest (KIRO 7): Sea-Tac Airport increasing parking rates on Jan. 1 (02.12.2026, 05:20 PST) https://mynorthwest.com/local/sea-tac-airport-parking-rates/4307096
+- MyNorthwest (KIRO 7): Washington task force releases 12 recommendations to prevent mass violence (02.12.2026, 05:16 PST) https://mynorthwest.com/crime-blotter/wa-mass-violence-task-force/4307094
+- KING 5: Harborview researchers propose nighttime e-scooter curfew (Schlagzeile Local-Seite) (abgerufen 02.12.2026) https://www.king5.com/local</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-02.mp3" length="5226966" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>523</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Dienstag, 1. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Dienstag, 1. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
