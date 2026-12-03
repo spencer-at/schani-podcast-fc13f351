@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Wed, 02 Dec 2026 15:41:48 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 15:43:11 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,53 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Donnerstag, 3. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Donnerstag, 3. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (03.12.2026), transkribiert (lückenhaft) (03.12.2026, 06:17 MEZ) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-03122026
+- ZIB2-Podcast (ORF): Zu Gast: Ralph Janik (Beschreibung) (02.12.2026, 22:38 MEZ) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-ralph-janik-voelkerrechtsexperte-oesterreichisches-institut-fuer-internationale-politik
+- Der Standard – Thema des Tages: Wir konsumieren uns kaputt (Beschreibung) (03.12.2026, 05:30 MEZ) https://themadestages.podigee.io/1983-wieso-wird-alles-so-schnell-kaputt
+- Alles auf Aktien (WELT): 7 Aktien mit Buffett-Gen und die tickende KI-Börsenuhr (erste 10 min transkribiert + Beschreibung) (03.12.2026, 04:45 MEZ) https://allesaufaktien.podigee.io/1767-7-aktien-mit-buffett-gen-und-die-tickende-ki-borsenuhr
+- Ohne Aktien wird's schwer: Warren Buffett &amp; sein Lebenswerk … Jensen Huang vergisst. (Beschreibung) (03.12.2026, 03:00 MEZ) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: mucki: „Die notwendige Größe haben wir …“ (Beschreibung) (03.12.2026, 05:00 MEZ) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: keine neue Folge seit 02.12.2026 (–) https://kiupdate.podigee.io/feed/mp3
+- heise kurz informiert: Kurz informiert 03.12.2026 – früh (03.12.2026, 05:30 MEZ) https://kurzinformiert.podigee.io/3048-kurz-informiert-03-12-2026-fruh
+- heise online: Artikel -11546831 (Chatkontrolle), -11545685 (Rasswet), -11546123 (Ionos), -11546057 (Wallet), -11546398 (Führerschein) (02.12.2026) https://heise.de/-11546831
+- The 404 Media Podcast: keine neue Folge seit 02.12.2026 (–) https://feeds.megaphone.fm/TBIEA2761282490
+- National Weather Service: Forecast Bellevue WA (SEW 131,68), Stand 03.12.2026 06:39 PST (abgerufen 03.12.2026 ca. 06:40 PST) https://api.weather.gov/gridpoints/SEW/131,68/forecast
+- Open-Meteo: Vancouver BC, heute/morgen (abgerufen 03.12.2026 ca. 06:40 PST) https://api.open-meteo.com
+- KING 5: Amazon invests nearly $2B in Washington state for major satellite operations expansion (02.12.2026, 19:36 PST) https://www.king5.com/article/money/business/amazon-invests-nearly-2-billion-washington-state-for-major-satellite-operations-expansion/281-e56023e1-415c-477b-b942-91b91a6291ec
+- KING 5: Washington state school districts sue state over alleged $800M education funding gap (02.12.2026, 19:12 PST) https://www.king5.com/article/news/education/washington-state-school-districts-sue-state-over-alleged-800m-education-funding-gap/281-cb078270-97bb-4c36-8c0e-7eabea519b03
+- CBC News: Broadway bike lanes: Vancouver council votes to advance work on 100 km of active transportation routes (02.12.2026, 20:30 PST) https://www.cbc.ca/news/canada/british-columbia/broadway-bike-lanes-vancouver-council-motion-9.7445986</description>
+      <itunes:summary>Schanis Morgenüberblick für Donnerstag, 3. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (03.12.2026), transkribiert (lückenhaft) (03.12.2026, 06:17 MEZ) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-03122026
+- ZIB2-Podcast (ORF): Zu Gast: Ralph Janik (Beschreibung) (02.12.2026, 22:38 MEZ) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-ralph-janik-voelkerrechtsexperte-oesterreichisches-institut-fuer-internationale-politik
+- Der Standard – Thema des Tages: Wir konsumieren uns kaputt (Beschreibung) (03.12.2026, 05:30 MEZ) https://themadestages.podigee.io/1983-wieso-wird-alles-so-schnell-kaputt
+- Alles auf Aktien (WELT): 7 Aktien mit Buffett-Gen und die tickende KI-Börsenuhr (erste 10 min transkribiert + Beschreibung) (03.12.2026, 04:45 MEZ) https://allesaufaktien.podigee.io/1767-7-aktien-mit-buffett-gen-und-die-tickende-ki-borsenuhr
+- Ohne Aktien wird's schwer: Warren Buffett &amp; sein Lebenswerk … Jensen Huang vergisst. (Beschreibung) (03.12.2026, 03:00 MEZ) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: mucki: „Die notwendige Größe haben wir …“ (Beschreibung) (03.12.2026, 05:00 MEZ) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: keine neue Folge seit 02.12.2026 (–) https://kiupdate.podigee.io/feed/mp3
+- heise kurz informiert: Kurz informiert 03.12.2026 – früh (03.12.2026, 05:30 MEZ) https://kurzinformiert.podigee.io/3048-kurz-informiert-03-12-2026-fruh
+- heise online: Artikel -11546831 (Chatkontrolle), -11545685 (Rasswet), -11546123 (Ionos), -11546057 (Wallet), -11546398 (Führerschein) (02.12.2026) https://heise.de/-11546831
+- The 404 Media Podcast: keine neue Folge seit 02.12.2026 (–) https://feeds.megaphone.fm/TBIEA2761282490
+- National Weather Service: Forecast Bellevue WA (SEW 131,68), Stand 03.12.2026 06:39 PST (abgerufen 03.12.2026 ca. 06:40 PST) https://api.weather.gov/gridpoints/SEW/131,68/forecast
+- Open-Meteo: Vancouver BC, heute/morgen (abgerufen 03.12.2026 ca. 06:40 PST) https://api.open-meteo.com
+- KING 5: Amazon invests nearly $2B in Washington state for major satellite operations expansion (02.12.2026, 19:36 PST) https://www.king5.com/article/money/business/amazon-invests-nearly-2-billion-washington-state-for-major-satellite-operations-expansion/281-e56023e1-415c-477b-b942-91b91a6291ec
+- KING 5: Washington state school districts sue state over alleged $800M education funding gap (02.12.2026, 19:12 PST) https://www.king5.com/article/news/education/washington-state-school-districts-sue-state-over-alleged-800m-education-funding-gap/281-cb078270-97bb-4c36-8c0e-7eabea519b03
+- CBC News: Broadway bike lanes: Vancouver council votes to advance work on 100 km of active transportation routes (02.12.2026, 20:30 PST) https://www.cbc.ca/news/canada/british-columbia/broadway-bike-lanes-vancouver-council-motion-9.7445986</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-03.mp3" length="5259096" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>526</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Mittwoch, 2. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Mittwoch, 2. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
