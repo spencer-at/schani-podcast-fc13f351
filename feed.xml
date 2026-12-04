@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Thu, 03 Dec 2026 15:43:11 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:38:00 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,49 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Freitag, 4. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Freitag, 4. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (04.12.2026), transkribiert (stark lückenhaft) (04.12.2026, 06:16 MEZ) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-04122026
+- Der Standard – Thema des Tages: Haben unsere Kinder noch eine Zukunft? (Beschreibung) (04.12.2026, 05:30 MEZ) https://themadestages.podigee.io/1982-haben-unsere-kinder-eine-zukunft-silke-muller
+- Alles auf Aktien (WELT): Bitcoins Quanten-Schock als 6 ETFs als Rauchmelder fürs Depot (erste 10 min transkribiert + Beschreibung) (04.12.2026, 04:45 MEZ) https://allesaufaktien.podigee.io/1768-bitcoins-quanten-schock-als-6-etfs-als-rauchmelder-furs-depot
+- Ohne Aktien wird's schwer: Bitcoin crasht. Jensen Huang wird gegrillt. … (Beschreibung) (04.12.2026, 03:00 MEZ) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge seit 03.12.2026 (mucki) (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: KI-Update kompakt: Kryptografie, Kanada, Siri AI, europäische KI-Chips + Begleitartikel (02.12.2026, 15:00 MEZ) https://heise.de/-11544608
+- heise kurz informiert: Kurz informiert 04.12.2026 – früh (04.12.2026, 05:30 MEZ) https://kurzinformiert.podigee.io/3050-kurz-informiert-04-12-2026-fruh
+- heise online: Artikel -11531630 (Bayern KI), -11547963 (Meta), -11548465 (Weltraumwaffen), -11548495 (Greenpeace) (03.12.2026) https://heise.de/-11531630
+- The 404 Media Podcast: keine neue Folge in den letzten 48 h (–) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Vancouver BC und Whistler BC, heute bis übermorgen (abgerufen 04.12.2026 ca. 06:40 (America/Vancouver)) https://api.open-meteo.com
+- Vancouver Sun: Vancouver property owners could see a 10 per cent bump in taxes (03.12.2026) https://vancouversun.com/news/vancouver-property-owners-could-see-a-10-per-cent-bump-in-taxes
+- Vancouver Sun: VPD reports $320M in fraud losses as officers urge seniors to guard against scams (03.12.2026) https://vancouversun.com/news/vpd-reports-320m-in-fraud-losses-as-officers-urge-seniors-to-guard-against-scams
+- Pique Newsmagazine: Whistler Mountain opens Harmony, bringing skiable terrain across resort to 935 acres (03.12.2026, 16:00 (Ortszeit)) https://www.piquenewsmagazine.com/local-news/whistler-mountain-opens-harmony-bringing-skiable-terrain-across-resort-to-935-acres-13090121</description>
+      <itunes:summary>Schanis Morgenüberblick für Freitag, 4. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (04.12.2026), transkribiert (stark lückenhaft) (04.12.2026, 06:16 MEZ) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-04122026
+- Der Standard – Thema des Tages: Haben unsere Kinder noch eine Zukunft? (Beschreibung) (04.12.2026, 05:30 MEZ) https://themadestages.podigee.io/1982-haben-unsere-kinder-eine-zukunft-silke-muller
+- Alles auf Aktien (WELT): Bitcoins Quanten-Schock als 6 ETFs als Rauchmelder fürs Depot (erste 10 min transkribiert + Beschreibung) (04.12.2026, 04:45 MEZ) https://allesaufaktien.podigee.io/1768-bitcoins-quanten-schock-als-6-etfs-als-rauchmelder-furs-depot
+- Ohne Aktien wird's schwer: Bitcoin crasht. Jensen Huang wird gegrillt. … (Beschreibung) (04.12.2026, 03:00 MEZ) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge seit 03.12.2026 (mucki) (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: KI-Update kompakt: Kryptografie, Kanada, Siri AI, europäische KI-Chips + Begleitartikel (02.12.2026, 15:00 MEZ) https://heise.de/-11544608
+- heise kurz informiert: Kurz informiert 04.12.2026 – früh (04.12.2026, 05:30 MEZ) https://kurzinformiert.podigee.io/3050-kurz-informiert-04-12-2026-fruh
+- heise online: Artikel -11531630 (Bayern KI), -11547963 (Meta), -11548465 (Weltraumwaffen), -11548495 (Greenpeace) (03.12.2026) https://heise.de/-11531630
+- The 404 Media Podcast: keine neue Folge in den letzten 48 h (–) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Vancouver BC und Whistler BC, heute bis übermorgen (abgerufen 04.12.2026 ca. 06:40 (America/Vancouver)) https://api.open-meteo.com
+- Vancouver Sun: Vancouver property owners could see a 10 per cent bump in taxes (03.12.2026) https://vancouversun.com/news/vancouver-property-owners-could-see-a-10-per-cent-bump-in-taxes
+- Vancouver Sun: VPD reports $320M in fraud losses as officers urge seniors to guard against scams (03.12.2026) https://vancouversun.com/news/vpd-reports-320m-in-fraud-losses-as-officers-urge-seniors-to-guard-against-scams
+- Pique Newsmagazine: Whistler Mountain opens Harmony, bringing skiable terrain across resort to 935 acres (03.12.2026, 16:00 (Ortszeit)) https://www.piquenewsmagazine.com/local-news/whistler-mountain-opens-harmony-bringing-skiable-terrain-across-resort-to-935-acres-13090121</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-04.mp3" length="4214982" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>421</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Donnerstag, 3. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Donnerstag, 3. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
