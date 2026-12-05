@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:38:00 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:40:25 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,49 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Samstag, 5. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Samstag, 5. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale (ORF): Morgenjournal um 7 (05.12.2026), transkribiert (lückenhaft) (05.12.2026, 07:00 MEZ) https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-7-05122026
+- Der Standard – Thema des Tages: Die unglaubliche Geschichte des Matthias Steiner (Beschreibung) (05.12.2026, 06:00 MEZ) https://themadestages.podigee.io/1981-die-unglaubliche-geschichte-des-matthias-steiner
+- Alles auf Aktien (WELT): Orakel, Genie, Legende – das wahre Vermächtnis des Warren Buffett (Beschreibung) (05.12.2026, 04:45 MEZ) https://allesaufaktien.podigee.io/b1769-orakel-genie-legende-das-wahre-vermachtnis-des-warren-buffett
+- Ohne Aktien wird's schwer: Airlines zwischen Krise &amp; Rekordumsätzen … (Beschreibung) (05.12.2026, 03:00 MEZ) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge in den letzten 48 h (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: Deep-Dive: Lokale KI-Modelle selbst betreiben (Beschreibung) (04.12.2026, 15:00 MEZ) https://kiupdate.podigee.io/694-04-12-2026
+- heise kurz informiert: Kurz informiert 04.12.2026 – spät (04.12.2026, 15:00 MEZ) https://kurzinformiert.podigee.io/3051-neue-episode
+- heise online: Artikel -11549373 (Sarow), -11548744 (Huang), -11548794 (Tesla/SpaceX), -11548968 (INC Ransom), -11549122 (Russland/Satelliten) (04.12.2026) https://heise.de/-11548744
+- The 404 Media Podcast: keine neue Folge in den letzten 48 h (–) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Whistler BC, heute bis übermorgen (abgerufen 05.12.2026 ca. 06:35 (America/Vancouver)) https://api.open-meteo.com
+- Pique Newsmagazine: Last sweep: Whistler Blackcomb ends six decades of volunteer ski patrol (04.12.2026, 08:00 (Ortszeit)) https://www.piquenewsmagazine.com/local-news
+- Pique Newsmagazine: Photos: WISH fundraiser brings in $67K for supported housing (04.12.2026, 14:00 (Ortszeit)) https://www.piquenewsmagazine.com/local-news
+- Pique Newsmagazine: Whistler to hold public hearing on 5,000 additional bed units (Dez. 2026) https://www.piquenewsmagazine.com/local-news</description>
+      <itunes:summary>Schanis Morgenüberblick für Samstag, 5. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale (ORF): Morgenjournal um 7 (05.12.2026), transkribiert (lückenhaft) (05.12.2026, 07:00 MEZ) https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-7-05122026
+- Der Standard – Thema des Tages: Die unglaubliche Geschichte des Matthias Steiner (Beschreibung) (05.12.2026, 06:00 MEZ) https://themadestages.podigee.io/1981-die-unglaubliche-geschichte-des-matthias-steiner
+- Alles auf Aktien (WELT): Orakel, Genie, Legende – das wahre Vermächtnis des Warren Buffett (Beschreibung) (05.12.2026, 04:45 MEZ) https://allesaufaktien.podigee.io/b1769-orakel-genie-legende-das-wahre-vermachtnis-des-warren-buffett
+- Ohne Aktien wird's schwer: Airlines zwischen Krise &amp; Rekordumsätzen … (Beschreibung) (05.12.2026, 03:00 MEZ) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge in den letzten 48 h (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: Deep-Dive: Lokale KI-Modelle selbst betreiben (Beschreibung) (04.12.2026, 15:00 MEZ) https://kiupdate.podigee.io/694-04-12-2026
+- heise kurz informiert: Kurz informiert 04.12.2026 – spät (04.12.2026, 15:00 MEZ) https://kurzinformiert.podigee.io/3051-neue-episode
+- heise online: Artikel -11549373 (Sarow), -11548744 (Huang), -11548794 (Tesla/SpaceX), -11548968 (INC Ransom), -11549122 (Russland/Satelliten) (04.12.2026) https://heise.de/-11548744
+- The 404 Media Podcast: keine neue Folge in den letzten 48 h (–) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Whistler BC, heute bis übermorgen (abgerufen 05.12.2026 ca. 06:35 (America/Vancouver)) https://api.open-meteo.com
+- Pique Newsmagazine: Last sweep: Whistler Blackcomb ends six decades of volunteer ski patrol (04.12.2026, 08:00 (Ortszeit)) https://www.piquenewsmagazine.com/local-news
+- Pique Newsmagazine: Photos: WISH fundraiser brings in $67K for supported housing (04.12.2026, 14:00 (Ortszeit)) https://www.piquenewsmagazine.com/local-news
+- Pique Newsmagazine: Whistler to hold public hearing on 5,000 additional bed units (Dez. 2026) https://www.piquenewsmagazine.com/local-news</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-05.mp3" length="3904125" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>390</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Freitag, 4. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Freitag, 4. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
