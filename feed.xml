@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:40:25 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:40:09 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,49 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Sonntag, 6. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Sonntag, 6. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale (ORF): Morgenjournal um 8 (06.12.2026), transkribiert (lückenhaft) (06.12.2026, 08:00 MEZ) https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-06122026
+- Der Standard – Thema des Tages: Josef Pröll über sein politisches Ende und seine Pläne als ÖFB-Chef (Beschreibung) (06.12.2026, 08:00 MEZ) https://themadestages.podigee.io/1984-josef-proll-uber-sein-politisches-ende-und-seine-plane-als-ofb-chef
+- Alles auf Aktien (WELT): Riester oder Depot? Die magische Wechselformel und die 5 Fallen (Beschreibung) (06.12.2026, 04:45 MEZ) https://allesaufaktien.podigee.io/b1770-riester-oder-depot-die-magische-wechselformel-und-die-5-fallen
+- Ohne Aktien wird's schwer: keine neue Folge seit 05.12.2026 (–) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: Cryptopocalypse: Hat KI jetzt den Bitcoin gekillt? Wasner + Steinschaden (Beschreibung) (06.12.2026, 14:32 MEZ) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: keine neue Folge seit 04.12.2026 (–) https://kiupdate.podigee.io/feed/mp3
+- heise kurz informiert: keine neue Folge seit 04.12.2026 (–) https://kurzinformiert.podigee.io
+- The 404 Media Podcast: keine neue Folge in den letzten 48 h (–) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Whistler BC, heute bis übermorgen (abgerufen 06.12.2026 ca. 05:40 PST (America/Vancouver)) https://api.open-meteo.com
+- Open-Meteo: Bad Ischl, heute bis übermorgen (abgerufen 06.12.2026 ca. 14:40 MEZ) https://api.open-meteo.com
+- Pique Newsmagazine: Laurie Edward takes the helm at Whistler Community Foundation (05.12.2026, 16:00 PST) https://www.piquenewsmagazine.com/local-news
+- Pique Newsmagazine: Whistler Blackcomb drops new full-length film, 'HOME' (05.12.2026, 14:00 PST) https://www.piquenewsmagazine.com/local-news
+- Pique Newsmagazine: SLRD balks at year-round fireworks ban in Area C (05.12.2026, 08:00 PST) https://www.piquenewsmagazine.com/local-news</description>
+      <itunes:summary>Schanis Morgenüberblick für Sonntag, 6. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale (ORF): Morgenjournal um 8 (06.12.2026), transkribiert (lückenhaft) (06.12.2026, 08:00 MEZ) https://sound.orf.at/podcast/oe1/oe1-journale/morgenjournal-um-8-06122026
+- Der Standard – Thema des Tages: Josef Pröll über sein politisches Ende und seine Pläne als ÖFB-Chef (Beschreibung) (06.12.2026, 08:00 MEZ) https://themadestages.podigee.io/1984-josef-proll-uber-sein-politisches-ende-und-seine-plane-als-ofb-chef
+- Alles auf Aktien (WELT): Riester oder Depot? Die magische Wechselformel und die 5 Fallen (Beschreibung) (06.12.2026, 04:45 MEZ) https://allesaufaktien.podigee.io/b1770-riester-oder-depot-die-magische-wechselformel-und-die-5-fallen
+- Ohne Aktien wird's schwer: keine neue Folge seit 05.12.2026 (–) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: Cryptopocalypse: Hat KI jetzt den Bitcoin gekillt? Wasner + Steinschaden (Beschreibung) (06.12.2026, 14:32 MEZ) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: keine neue Folge seit 04.12.2026 (–) https://kiupdate.podigee.io/feed/mp3
+- heise kurz informiert: keine neue Folge seit 04.12.2026 (–) https://kurzinformiert.podigee.io
+- The 404 Media Podcast: keine neue Folge in den letzten 48 h (–) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Whistler BC, heute bis übermorgen (abgerufen 06.12.2026 ca. 05:40 PST (America/Vancouver)) https://api.open-meteo.com
+- Open-Meteo: Bad Ischl, heute bis übermorgen (abgerufen 06.12.2026 ca. 14:40 MEZ) https://api.open-meteo.com
+- Pique Newsmagazine: Laurie Edward takes the helm at Whistler Community Foundation (05.12.2026, 16:00 PST) https://www.piquenewsmagazine.com/local-news
+- Pique Newsmagazine: Whistler Blackcomb drops new full-length film, 'HOME' (05.12.2026, 14:00 PST) https://www.piquenewsmagazine.com/local-news
+- Pique Newsmagazine: SLRD balks at year-round fireworks ban in Area C (05.12.2026, 08:00 PST) https://www.piquenewsmagazine.com/local-news</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-06.mp3" length="3165643" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>317</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Samstag, 5. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Samstag, 5. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
