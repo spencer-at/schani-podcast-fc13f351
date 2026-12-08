@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Mon, 07 Dec 2026 06:48:02 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:54:33 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,43 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Dienstag, 8. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Dienstag, 8. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Abendjournal um 18 (07.12.2026) – eigenes Transkript (faster-whisper „small“), Feed ohne Shownotes (07.12.2026, 18:35) https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-07122026
+- Thema des Tages (DER STANDARD): Warum Nordkorea immer mächtiger wird – Rüdiger Frank (nur Beschreibung) (07.12.2026, 05:30) https://themadestages.podigee.io/1985-ukraine-china-russland-warum-nordkorea-immer-machtiger-wird-rudiger-frank
+- Was jetzt? (DIE ZEIT): Wird Ulrich Siegmund erster AfD-Ministerpräsident? (nur Beschreibung) (08.12.2026, 05:55) https://www.zeit.de/was-jetzt
+- Alles auf Aktien (WELT): Musks geplatzte Megafusion und die Neocloud-Dämmerung – eigenes Transkript der ersten 12 Minuten (08.12.2026, 04:45) https://allesaufaktien.podigee.io/1770-musks-geplatzte-megafusion-und-die-neocloud-dammerung
+- Ohne Aktien wird's schwer: Kein Deal bei SpaceX &amp; Tesla. Starbucks-Comeback. KI-Aktien down. Koç dominiert Türkei. (Beschreibung) (08.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: Cryptopocalypse: Hat KI jetzt den Bitcoin gekillt? Wasner + Steinschaden #35 (Beschreibung) (06.12.2026, 14:32) https://api.riverside.com/hosting/uw69nfsF.rss
+- KI-Update (heise): KI-Update kompakt: dots im Test, Kryptografie, OpenAI vs. Apple, Samsung Heavy – eigenes Transkript der ersten 12 Minuten (07.12.2026, 15:00) https://kiupdate.podigee.io/695-07-12-2026
+- kurz informiert (heise): Kurz informiert 08.12.2026 – früh – Transkript + Artikel heise.de/-11551487, -11551949, -11551867, -11551829, -11551977 (08.12.2026, 05:30) https://kurzinformiert.podigee.io/3054-kurz-informiert-08-12-2026-fruh
+- The 404 Media Podcast: Meta Grants More Freedom to Chatbots Than Sex Workers (Beschreibung) (07.12.2026, 12:00) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Vorhersage Bad Ischl (47.71 N, 13.62 E), abgerufen 08.12.2026 ~06:50 (08.12.2026) https://api.open-meteo.com/v1/forecast?latitude=47.711&amp;longitude=13.62</description>
+      <itunes:summary>Schanis Morgenüberblick für Dienstag, 8. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Abendjournal um 18 (07.12.2026) – eigenes Transkript (faster-whisper „small“), Feed ohne Shownotes (07.12.2026, 18:35) https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-07122026
+- Thema des Tages (DER STANDARD): Warum Nordkorea immer mächtiger wird – Rüdiger Frank (nur Beschreibung) (07.12.2026, 05:30) https://themadestages.podigee.io/1985-ukraine-china-russland-warum-nordkorea-immer-machtiger-wird-rudiger-frank
+- Was jetzt? (DIE ZEIT): Wird Ulrich Siegmund erster AfD-Ministerpräsident? (nur Beschreibung) (08.12.2026, 05:55) https://www.zeit.de/was-jetzt
+- Alles auf Aktien (WELT): Musks geplatzte Megafusion und die Neocloud-Dämmerung – eigenes Transkript der ersten 12 Minuten (08.12.2026, 04:45) https://allesaufaktien.podigee.io/1770-musks-geplatzte-megafusion-und-die-neocloud-dammerung
+- Ohne Aktien wird's schwer: Kein Deal bei SpaceX &amp; Tesla. Starbucks-Comeback. KI-Aktien down. Koç dominiert Türkei. (Beschreibung) (08.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: Cryptopocalypse: Hat KI jetzt den Bitcoin gekillt? Wasner + Steinschaden #35 (Beschreibung) (06.12.2026, 14:32) https://api.riverside.com/hosting/uw69nfsF.rss
+- KI-Update (heise): KI-Update kompakt: dots im Test, Kryptografie, OpenAI vs. Apple, Samsung Heavy – eigenes Transkript der ersten 12 Minuten (07.12.2026, 15:00) https://kiupdate.podigee.io/695-07-12-2026
+- kurz informiert (heise): Kurz informiert 08.12.2026 – früh – Transkript + Artikel heise.de/-11551487, -11551949, -11551867, -11551829, -11551977 (08.12.2026, 05:30) https://kurzinformiert.podigee.io/3054-kurz-informiert-08-12-2026-fruh
+- The 404 Media Podcast: Meta Grants More Freedom to Chatbots Than Sex Workers (Beschreibung) (07.12.2026, 12:00) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Vorhersage Bad Ischl (47.71 N, 13.62 E), abgerufen 08.12.2026 ~06:50 (08.12.2026) https://api.open-meteo.com/v1/forecast?latitude=47.711&amp;longitude=13.62</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-08.mp3" length="4173970" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>417</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Montag, 7. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Montag, 7. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
