@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:54:33 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:50:13 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,51 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Mittwoch, 9. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Mittwoch, 9. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (09.12.2026) – eigenes Transkript (faster-whisper „small“), stellenweise lückenhaft (09.12.2026, 06:19) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-09122026
+- Thema des Tages (DER STANDARD): Ex-Armeechef warnt: „Europa wird erst reagieren, wenn etwas passiert“ – Thomas Süssli (nur Beschreibung) (09.12.2026, 05:30) https://themadestages.podigee.io/1986-ex-armeechef-warnt-europa-wird-erst-reagieren-wenn-etwas-passiert-thomas-sussli
+- Alles auf Aktien (WELT): Das gefährliche Urteil für ETF-Sparer und Buffetts Cash-Trick – eigenes Transkript, lückenhaft, + Beschreibung (09.12.2026, 04:45) https://allesaufaktien.podigee.io/1771-das-gefahrliche-urteil-fur-etf-sparer-und-buffetts-cash-trick
+- Ohne Aktien wird's schwer: Buffetts Japan-Aktien: Noch spannend? ManU-Deal, Rohstoff-Boom &amp; Epiroc (Beschreibung) (09.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge im Zeitfenster (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise kurz informiert: Kurz informiert 09.12.2026 – früh (Nestlé, Ionos, AWS und Azure, Hotlines, Satelliten) (09.12.2026, 05:30) https://kurzinformiert.podigee.io/3056-kurz-informiert-09-12-2026-fruh
+- heise online: Angriff auf Nestlé: Zwei Erpresserbanden reklamieren Datenklau (08.12.2026, 14:49) https://heise.de/-11553317
+- heise online: So massiv war der Cyberangriff auf Ionos (08.12.2026, 15:10) https://heise.de/-11550329
+- heise online: Cloudriesen unter Aufsicht: AWS und Azure müssen sich öffnen (08.12.2026, 17:40) https://heise.de/-11553585
+- heise online: Neues Gesetz in USA: Schluss mit Hotlines ohne Menschen (08.12.2026, 15:42) https://heise.de/-11552945
+- heise online / dpa: Satelliten könnten Nachthimmel extrem verändern (08.12.2026, 15:07) https://heise.de/-11553331
+- heise KI-Update: KI-Update kompakt: dots im Test, Kryptografie, OpenAI vs. Apple, Samsung Heavy (07.12.2026, 15:00) https://heise.de/-11547356
+- The 404 Media Podcast: Meta Grants More Freedom to Chatbots Than Sex Workers (Beschreibung) (07.12.2026, 12:00) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Bad Ischl, aktuell + 9.–11.12.2026, abgerufen 09.12.2026 ca. 06:46 (09.12.2026) https://api.open-meteo.com/v1/forecast?latitude=47.71&amp;longitude=13.62</description>
+      <itunes:summary>Schanis Morgenüberblick für Mittwoch, 9. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (09.12.2026) – eigenes Transkript (faster-whisper „small“), stellenweise lückenhaft (09.12.2026, 06:19) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-09122026
+- Thema des Tages (DER STANDARD): Ex-Armeechef warnt: „Europa wird erst reagieren, wenn etwas passiert“ – Thomas Süssli (nur Beschreibung) (09.12.2026, 05:30) https://themadestages.podigee.io/1986-ex-armeechef-warnt-europa-wird-erst-reagieren-wenn-etwas-passiert-thomas-sussli
+- Alles auf Aktien (WELT): Das gefährliche Urteil für ETF-Sparer und Buffetts Cash-Trick – eigenes Transkript, lückenhaft, + Beschreibung (09.12.2026, 04:45) https://allesaufaktien.podigee.io/1771-das-gefahrliche-urteil-fur-etf-sparer-und-buffetts-cash-trick
+- Ohne Aktien wird's schwer: Buffetts Japan-Aktien: Noch spannend? ManU-Deal, Rohstoff-Boom &amp; Epiroc (Beschreibung) (09.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge im Zeitfenster (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise kurz informiert: Kurz informiert 09.12.2026 – früh (Nestlé, Ionos, AWS und Azure, Hotlines, Satelliten) (09.12.2026, 05:30) https://kurzinformiert.podigee.io/3056-kurz-informiert-09-12-2026-fruh
+- heise online: Angriff auf Nestlé: Zwei Erpresserbanden reklamieren Datenklau (08.12.2026, 14:49) https://heise.de/-11553317
+- heise online: So massiv war der Cyberangriff auf Ionos (08.12.2026, 15:10) https://heise.de/-11550329
+- heise online: Cloudriesen unter Aufsicht: AWS und Azure müssen sich öffnen (08.12.2026, 17:40) https://heise.de/-11553585
+- heise online: Neues Gesetz in USA: Schluss mit Hotlines ohne Menschen (08.12.2026, 15:42) https://heise.de/-11552945
+- heise online / dpa: Satelliten könnten Nachthimmel extrem verändern (08.12.2026, 15:07) https://heise.de/-11553331
+- heise KI-Update: KI-Update kompakt: dots im Test, Kryptografie, OpenAI vs. Apple, Samsung Heavy (07.12.2026, 15:00) https://heise.de/-11547356
+- The 404 Media Podcast: Meta Grants More Freedom to Chatbots Than Sex Workers (Beschreibung) (07.12.2026, 12:00) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Bad Ischl, aktuell + 9.–11.12.2026, abgerufen 09.12.2026 ca. 06:46 (09.12.2026) https://api.open-meteo.com/v1/forecast?latitude=47.71&amp;longitude=13.62</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-09.mp3" length="4000256" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>400</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Dienstag, 8. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Dienstag, 8. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
