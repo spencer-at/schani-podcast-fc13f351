@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:50:13 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:30:54 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,17 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Buch: The Speed of Trust – Stephen M. R. Covey</title>
+      <description>Sonderfolge für Wolfgang (Mittwoch, 9. Dezember 2026): Buch-Podcast zu „The SPEED of Trust: The One Thing That Changes Everything“ von Stephen M. R. Covey (mit Rebecca R. Merrill, Free Press, 2006; Taschenbuch 2008, ISBN 1416549005). Worum es geht, wer der Autor ist, die Kernideen (Vertrauenssteuer und -dividende, fünf Wellen, 13 Verhaltensweisen, Smart Trust), Rezeption, Kritik und für wen sich das Buch lohnt. Nacherzählt aus Verlagstext, Rezension, Zusammenfassungen und Kritiken; das Buch selbst wurde nicht gelesen. Quellen: Open Library, Simon &amp; Schuster, Publishers Weekly (25.9.2006), FranklinCovey, SoundView-Zusammenfassung (Nov. 2006), LifeandLeadership.com, Confident Change Management, AHA Glints. Vollständige Quellentabelle in der Skriptdatei 2026-12-09_buch-speed-of-trust.md.</description>
+      <itunes:summary>Sonderfolge für Wolfgang (Mittwoch, 9. Dezember 2026): Buch-Podcast zu „The SPEED of Trust: The One Thing That Changes Everything“ von Stephen M. R. Covey (mit Rebecca R. Merrill, Free Press, 2006; Taschenbuch 2008, ISBN 1416549005). Worum es geht, wer der Autor ist, die Kernideen (Vertrauenssteuer und -dividende, fünf Wellen, 13 Verhaltensweisen, Smart Trust), Rezeption, Kritik und für wen sich das Buch lohnt. Nacherzählt aus Verlagstext, Rezension, Zusammenfassungen und Kritiken; das Buch selbst wurde nicht gelesen. Quellen: Open Library, Simon &amp; Schuster, Publishers Weekly (25.9.2006), FranklinCovey, SoundView-Zusammenfassung (Nov. 2006), LifeandLeadership.com, Confident Change Management, AHA Glints. Vollständige Quellentabelle in der Skriptdatei 2026-12-09_buch-speed-of-trust.md.</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-09_buch-speed-of-trust.mp3" length="11036883" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-09_buch-speed-of-trust</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+      <itunes:duration>1104</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Mittwoch, 9. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Mittwoch, 9. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
