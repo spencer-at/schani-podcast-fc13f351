@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:30:54 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:54:02 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,53 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Donnerstag, 10. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Donnerstag, 10. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (10.12.2026) – eigenes Transkript (faster-whisper „small"), stellenweise lückenhaft (10.12.2026, 06:18) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-10122026
+- ZIB2-Podcast (ORF): Zu Gast: Christian Stocker (Zitat über Ö1-Frühjournal) (09.12.2026, 22:38) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-christian-stocker-bundeskanzler-oevp
+- Thema des Tages (DER STANDARD): Eskaliert Putin 2027 den Krieg gegen Europa? – Markus Reisner (nur Beschreibung) (10.12.2026, 05:30) https://themadestages.podigee.io/1987-eskaliert-putin-2027-den-krieg-gegen-europa-markus-reisner
+- Alles auf Aktien (WELT): Zins-Ohrfeige für Trump und neuer 1-Euro-Job bei Nvidia – eigenes Transkript, lückenhaft (10.12.2026, 04:45) https://allesaufaktien.podigee.io/1772-zins-ohrfeige-fur-trump-und-neuer-1-euro-job-bei-nvidia
+- Ohne Aktien wird's schwer: Bitcoin: Wie geht's weiter? Adobe down, Broadcom solide, … (Beschreibung) (10.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge im Zeitfenster (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise kurz informiert: Kurz informiert 10.12.2026 – früh (Chatkontrolle, Werbeverbot, EPRIS, Kryptografie, Datenschutzvorfall) (10.12.2026, 05:30) https://kurzinformiert.podigee.io/3058-kurz-informiert-10-12-2026-fruh
+- heise online: Chatkontrolle 2.0 vor dem Aus (09.12.2026, 14:56) https://heise.de/-11554835
+- heise online: EU-Gericht bestätigt Verbot gezielter Werbung auf Facebook und Instagram (09.12.2026, 13:13) https://heise.de/-11554753
+- heise online: EPRIS: Polizei kann Aktenhinweise EU-weit abfragen (09.12.2026, 16:46) https://heise.de/-11554988
+- heise online: Quantencomputer: BaFin fordert Finanzunternehmen zum Handeln auf (09.12.2026, 17:08) https://heise.de/-11555151
+- heise online: Datenschutzvorfall bei Parteitag der Grünen (09.12.2026, 17:55) https://heise.de/-11555297
+- heise KI-Update: KI-Update kompakt: Schmuggelroute, KI überzeugt, Artex hackt sich, KI im All, Tencent (nur Beschreibung) (09.12.2026, 15:00) https://kiupdate.podigee.io/696-ki-update-kompakt-schmuggelroute-ki-uberzeugt-artex-hackt-sich-ki-im-all-tencent
+- The 404 Media Podcast: The New Apple Watch Will Record Everyone, All the Time (Beschreibung) (09.12.2026, 12:00) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Bad Ischl, aktuell + 10.–12.12.2026, abgerufen 10.12.2026 ca. 06:50 (10.12.2026) https://api.open-meteo.com/v1/forecast?latitude=47.71&amp;longitude=13.62</description>
+      <itunes:summary>Schanis Morgenüberblick für Donnerstag, 10. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (10.12.2026) – eigenes Transkript (faster-whisper „small"), stellenweise lückenhaft (10.12.2026, 06:18) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-10122026
+- ZIB2-Podcast (ORF): Zu Gast: Christian Stocker (Zitat über Ö1-Frühjournal) (09.12.2026, 22:38) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-christian-stocker-bundeskanzler-oevp
+- Thema des Tages (DER STANDARD): Eskaliert Putin 2027 den Krieg gegen Europa? – Markus Reisner (nur Beschreibung) (10.12.2026, 05:30) https://themadestages.podigee.io/1987-eskaliert-putin-2027-den-krieg-gegen-europa-markus-reisner
+- Alles auf Aktien (WELT): Zins-Ohrfeige für Trump und neuer 1-Euro-Job bei Nvidia – eigenes Transkript, lückenhaft (10.12.2026, 04:45) https://allesaufaktien.podigee.io/1772-zins-ohrfeige-fur-trump-und-neuer-1-euro-job-bei-nvidia
+- Ohne Aktien wird's schwer: Bitcoin: Wie geht's weiter? Adobe down, Broadcom solide, … (Beschreibung) (10.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge im Zeitfenster (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise kurz informiert: Kurz informiert 10.12.2026 – früh (Chatkontrolle, Werbeverbot, EPRIS, Kryptografie, Datenschutzvorfall) (10.12.2026, 05:30) https://kurzinformiert.podigee.io/3058-kurz-informiert-10-12-2026-fruh
+- heise online: Chatkontrolle 2.0 vor dem Aus (09.12.2026, 14:56) https://heise.de/-11554835
+- heise online: EU-Gericht bestätigt Verbot gezielter Werbung auf Facebook und Instagram (09.12.2026, 13:13) https://heise.de/-11554753
+- heise online: EPRIS: Polizei kann Aktenhinweise EU-weit abfragen (09.12.2026, 16:46) https://heise.de/-11554988
+- heise online: Quantencomputer: BaFin fordert Finanzunternehmen zum Handeln auf (09.12.2026, 17:08) https://heise.de/-11555151
+- heise online: Datenschutzvorfall bei Parteitag der Grünen (09.12.2026, 17:55) https://heise.de/-11555297
+- heise KI-Update: KI-Update kompakt: Schmuggelroute, KI überzeugt, Artex hackt sich, KI im All, Tencent (nur Beschreibung) (09.12.2026, 15:00) https://kiupdate.podigee.io/696-ki-update-kompakt-schmuggelroute-ki-uberzeugt-artex-hackt-sich-ki-im-all-tencent
+- The 404 Media Podcast: The New Apple Watch Will Record Everyone, All the Time (Beschreibung) (09.12.2026, 12:00) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Bad Ischl, aktuell + 10.–12.12.2026, abgerufen 10.12.2026 ca. 06:50 (10.12.2026) https://api.open-meteo.com/v1/forecast?latitude=47.71&amp;longitude=13.62</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-10.mp3" length="4967570" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>497</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Buch: The Speed of Trust – Stephen M. R. Covey</title>
       <description>Sonderfolge für Wolfgang (Mittwoch, 9. Dezember 2026): Buch-Podcast zu „The SPEED of Trust: The One Thing That Changes Everything“ von Stephen M. R. Covey (mit Rebecca R. Merrill, Free Press, 2006; Taschenbuch 2008, ISBN 1416549005). Worum es geht, wer der Autor ist, die Kernideen (Vertrauenssteuer und -dividende, fünf Wellen, 13 Verhaltensweisen, Smart Trust), Rezeption, Kritik und für wen sich das Buch lohnt. Nacherzählt aus Verlagstext, Rezension, Zusammenfassungen und Kritiken; das Buch selbst wurde nicht gelesen. Quellen: Open Library, Simon &amp; Schuster, Publishers Weekly (25.9.2006), FranklinCovey, SoundView-Zusammenfassung (Nov. 2006), LifeandLeadership.com, Confident Change Management, AHA Glints. Vollständige Quellentabelle in der Skriptdatei 2026-12-09_buch-speed-of-trust.md.</description>
