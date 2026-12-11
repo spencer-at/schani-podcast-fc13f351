@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:54:02 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:44:54 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,51 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Freitag, 11. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Freitag, 11. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (11.12.2026) – eigenes Transkript, stellenweise lückenhaft (11.12.2026, 06:19) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-11122026
+- Thema des Tages (DER STANDARD): Müssen wir das Finanzsystem stürzen? – Maja Göpel (nur Beschreibung) (11.12.2026, 05:30) https://themadestages.podigee.io/1989-mussen-wir-das-finanzsystem-sturzen-maja-gopel
+- Alles auf Aktien (WELT): Vollbremsung bei Vonovia und die neue Stärke der Schwellenländer – eigenes Transkript, lückenhaft (11.12.2026, 04:45) https://allesaufaktien.podigee.io/1773-vollbremsung-bei-vonovia-und-die-neue-starke-der-schwellenlander
+- Ohne Aktien wird's schwer: KI-sichere Aktien von Bill Gates. Birkenstock crasht, … (Beschreibung) (11.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: „50 Prozent des US-Wirtschaftswachstums stammen aus KI-Boom" (Beschreibung) (10.12.2026, 20:06) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise kurz informiert: Kurz informiert 11.12.2026 – früh (11.12.2026, 05:30) https://kurzinformiert.podigee.io/3060-kurz-informiert-11-12-2026-fruh
+- heise online: Studie: Abschwächung des Golfstroms … (10.12.2026, 18:18) https://heise.de/-11556222
+- heise online: KI in der Verwaltung: Bund will vollautomatische Bescheide per Gesetz erlauben (10.12.2026, 15:25) https://heise.de/-11556280
+- heise online: Pro Bahn kritisiert Hyperloop-Pläne der Bundesregierung (10.12.2026, 15:50) https://heise.de/-11556319
+- heise online: DHL meldet illegalen Zugriff auf interne Systeme (10.12.2026, 18:52) https://heise.de/-11556848
+- heise online: Hoher Verkaufsdruck: SSD-Preise sinken um bis zu 25 Prozent (10.12.2026, 17:35) https://heise.de/-11556670
+- heise KI-Update: keine neue Folge seit 09.12.2026 (–) https://kiupdate.podigee.io/feed/mp3
+- The 404 Media Podcast: keine neue Folge seit 09.12.2026 (–) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Bad Ischl, aktuell + 11.–13.12.2026, abgerufen 11.12.2026 ca. 06:45 (11.12.2026) https://api.open-meteo.com/v1/forecast?latitude=47.71&amp;longitude=13.62</description>
+      <itunes:summary>Schanis Morgenüberblick für Freitag, 11. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (11.12.2026) – eigenes Transkript, stellenweise lückenhaft (11.12.2026, 06:19) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-11122026
+- Thema des Tages (DER STANDARD): Müssen wir das Finanzsystem stürzen? – Maja Göpel (nur Beschreibung) (11.12.2026, 05:30) https://themadestages.podigee.io/1989-mussen-wir-das-finanzsystem-sturzen-maja-gopel
+- Alles auf Aktien (WELT): Vollbremsung bei Vonovia und die neue Stärke der Schwellenländer – eigenes Transkript, lückenhaft (11.12.2026, 04:45) https://allesaufaktien.podigee.io/1773-vollbremsung-bei-vonovia-und-die-neue-starke-der-schwellenlander
+- Ohne Aktien wird's schwer: KI-sichere Aktien von Bill Gates. Birkenstock crasht, … (Beschreibung) (11.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: „50 Prozent des US-Wirtschaftswachstums stammen aus KI-Boom" (Beschreibung) (10.12.2026, 20:06) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise kurz informiert: Kurz informiert 11.12.2026 – früh (11.12.2026, 05:30) https://kurzinformiert.podigee.io/3060-kurz-informiert-11-12-2026-fruh
+- heise online: Studie: Abschwächung des Golfstroms … (10.12.2026, 18:18) https://heise.de/-11556222
+- heise online: KI in der Verwaltung: Bund will vollautomatische Bescheide per Gesetz erlauben (10.12.2026, 15:25) https://heise.de/-11556280
+- heise online: Pro Bahn kritisiert Hyperloop-Pläne der Bundesregierung (10.12.2026, 15:50) https://heise.de/-11556319
+- heise online: DHL meldet illegalen Zugriff auf interne Systeme (10.12.2026, 18:52) https://heise.de/-11556848
+- heise online: Hoher Verkaufsdruck: SSD-Preise sinken um bis zu 25 Prozent (10.12.2026, 17:35) https://heise.de/-11556670
+- heise KI-Update: keine neue Folge seit 09.12.2026 (–) https://kiupdate.podigee.io/feed/mp3
+- The 404 Media Podcast: keine neue Folge seit 09.12.2026 (–) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Bad Ischl, aktuell + 11.–13.12.2026, abgerufen 11.12.2026 ca. 06:45 (11.12.2026) https://api.open-meteo.com/v1/forecast?latitude=47.71&amp;longitude=13.62</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-11.mp3" length="5299325" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>530</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Donnerstag, 10. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Donnerstag, 10. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
