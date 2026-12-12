@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:44:54 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:45:23 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,49 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Samstag, 12. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Samstag, 12. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Abendjournal um 18 (11.12.2026) – eigenes Transkript der ersten 12 Min., stellenweise lückenhaft (Frühjournal 12.12. um 06:40 noch nicht im Feed) (11.12.2026, 18:32) https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-11122026
+- Thema des Tages (DER STANDARD): Wie verteidigen die Eurofighter-Piloten Österreich? – Patrick Wöss (nur Beschreibung) (12.12.2026, 06:00) https://themadestages.podigee.io/1988-wie-verteidigen-die-eurofighter-piloten-osterreich-patrick-woss
+- Alles auf Aktien (WELT): 30.000 oder 130.000? Die Bitcoin-Prognose der Krypto-Koryphäe – Beschreibung + eigenes Transkript der ersten 15 Min., lückenhaft (12.12.2026, 04:45) https://allesaufaktien.podigee.io/b1774-30-000-oder-130-000-die-bitcoin-prognose-der-krypto-koryphae
+- Ohne Aktien wird's schwer: Cybersecurity: Wie unsicher ist die Lage? Secunet-CEO … (Beschreibung) (12.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge seit 10.12.2026 (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: KI-Update kompakt: everPal, Weight Space Labs, Stromverbrauch, Astronomie (Begleitartikel) (11.12.2026, 15:00) https://heise.de/-11555554
+- heise kurz informiert: Kurz informiert 11.12.2026 – spät (11.12.2026, 15:00) https://kurzinformiert.podigee.io/3061-kurz-informiert-11-12-2026-spat
+- heise online: Putin bietet USA Rechenzentren in Kohlebergwerken der russischen Arktis an (11.12.2026, 05:04) https://heise.de/-11556976
+- heise online: KI-Boom: Texas steht vor enormem Anstieg des Strombedarfs (11.12.2026, 10:52) https://heise.de/-11557567
+- heise online: Ex-Microsoft-Entwickler verrät: Darum gibt es Solitär und Co. in Windows (11.12.2026, 12:24) https://heise.de/-11557822
+- heise online: NASA: Voyager 1 sendet dank Notizen aus dem Jahr 1981 wieder Daten (11.12.2026, 07:52) https://heise.de/-11556994
+- The 404 Media Podcast: keine neue Folge im 48-h-Fenster (–) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Bad Ischl, aktuell + 12.–14.12.2026, abgerufen 12.12.2026 ca. 06:45 (12.12.2026) https://api.open-meteo.com/v1/forecast?latitude=47.71&amp;longitude=13.62</description>
+      <itunes:summary>Schanis Morgenüberblick für Samstag, 12. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Abendjournal um 18 (11.12.2026) – eigenes Transkript der ersten 12 Min., stellenweise lückenhaft (Frühjournal 12.12. um 06:40 noch nicht im Feed) (11.12.2026, 18:32) https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-11122026
+- Thema des Tages (DER STANDARD): Wie verteidigen die Eurofighter-Piloten Österreich? – Patrick Wöss (nur Beschreibung) (12.12.2026, 06:00) https://themadestages.podigee.io/1988-wie-verteidigen-die-eurofighter-piloten-osterreich-patrick-woss
+- Alles auf Aktien (WELT): 30.000 oder 130.000? Die Bitcoin-Prognose der Krypto-Koryphäe – Beschreibung + eigenes Transkript der ersten 15 Min., lückenhaft (12.12.2026, 04:45) https://allesaufaktien.podigee.io/b1774-30-000-oder-130-000-die-bitcoin-prognose-der-krypto-koryphae
+- Ohne Aktien wird's schwer: Cybersecurity: Wie unsicher ist die Lage? Secunet-CEO … (Beschreibung) (12.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge seit 10.12.2026 (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: KI-Update kompakt: everPal, Weight Space Labs, Stromverbrauch, Astronomie (Begleitartikel) (11.12.2026, 15:00) https://heise.de/-11555554
+- heise kurz informiert: Kurz informiert 11.12.2026 – spät (11.12.2026, 15:00) https://kurzinformiert.podigee.io/3061-kurz-informiert-11-12-2026-spat
+- heise online: Putin bietet USA Rechenzentren in Kohlebergwerken der russischen Arktis an (11.12.2026, 05:04) https://heise.de/-11556976
+- heise online: KI-Boom: Texas steht vor enormem Anstieg des Strombedarfs (11.12.2026, 10:52) https://heise.de/-11557567
+- heise online: Ex-Microsoft-Entwickler verrät: Darum gibt es Solitär und Co. in Windows (11.12.2026, 12:24) https://heise.de/-11557822
+- heise online: NASA: Voyager 1 sendet dank Notizen aus dem Jahr 1981 wieder Daten (11.12.2026, 07:52) https://heise.de/-11556994
+- The 404 Media Podcast: keine neue Folge im 48-h-Fenster (–) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Bad Ischl, aktuell + 12.–14.12.2026, abgerufen 12.12.2026 ca. 06:45 (12.12.2026) https://api.open-meteo.com/v1/forecast?latitude=47.71&amp;longitude=13.62</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-12.mp3" length="4689366" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>469</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Freitag, 11. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Freitag, 11. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
