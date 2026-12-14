@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:56:13 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 06:45:47 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,61 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Montag, 14. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Montag, 14. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Abendjournal um 18 (13.12.2026) – eigenes Transkript (erste 8–12 Min.) unbrauchbar, nicht verwertet; Frühjournal 14.12. um 06:40 noch nicht im Feed (13.12.2026, 18:26) https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-13122026
+- Thema des Tages (DER STANDARD): Explosion in Serbien: Was wir wissen – Beschreibung (14.12.2026, 05:30) https://themadestages.podigee.io/1991-explosion-in-serbien-was-wir-wissen-konstantin-flemig
+- Was jetzt? (ZEIT): G20: Wer bestimmt die neue Weltordnung? – Beschreibung (14.12.2026, 05:55) https://www.zeit.de/was-jetzt
+- DER STANDARD: Mindestens 39 Tote bei Erdbeben im Nordwesten Chinas (14.12.2026, 05:43) https://www.derstandard.at/story/3000000353994
+- DER STANDARD: Trump lädt nur 19 Länder zum G20-Gipfel ein, sehr wohl aber Russland (13.12.2026, 18:00) https://www.derstandard.at/story/3000000353726
+- DER STANDARD: Putin soll bei G20-Gipfel per Video zugeschaltet werden (Livebericht, RSS-Teaser) (14.12.2026, 06:01) https://www.derstandard.at/jetzt/livebericht/3000000353990
+- DER STANDARD: Verhandlungen über Bundesstaatsanwaltschaft für ÖVP gescheitert (13.12.2026, 20:47) https://www.derstandard.at/story/3000000353985
+- DER STANDARD: 89 Prozent der SPÖ-Wähler befürworten Bablers Abgang (14.12.2026, 05:00) https://www.derstandard.at/story/3000000351069
+- ZIB2-Podcast (ORF): Zu Gast: Erich Fenninger, Direktor Volkshilfe – Beschreibung (13.12.2026, 22:13) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-erich-fenninger-direktor-volkshilfe
+- Alles auf Aktien (WELT): Die 8 Aktien der Darts-WM und Euer Weg zur ersten Million – Beschreibung (Transkript unbrauchbar) (14.12.2026, 04:45) https://allesaufaktien.podigee.io/1774-die-8-aktien-der-darts-wm-und-euer-weg-zur-ersten-million
+- Ohne Aktien wird's schwer: Ferrari-Boot &amp; Kreuzfahrt-Gefahr aus China … – Beschreibung (14.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge im Zeitfenster (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise online: US-Medien: OpenAI verfehlt Umsatzziele und will schneller an die Börse (13.12.2026, 17:39) https://www.heise.de/news/US-Medien-OpenAI-verfehlt-Umsatzziele-und-will-schneller-an-die-Boerse-11558763.html
+- heise online: Quantencomputer: USA verschärfen Exportbedingungen (13.12.2026, 13:38) https://www.heise.de/news/Quantencomputer-USA-verschaerfen-Exportbedingungen-11558711.html
+- heise online: Kyiv 2027: Ukrainer baut Strategiespiel mit Claude Code (13.12.2026, 17:57) https://www.heise.de/news/Bei-Kyiv-2027-verteidigt-man-die-ukrainische-Hauptstadt-Spiel-entstand-mit-KI-11558753.html
+- heise online: WhatsApp erlaubt Austausch von Fotos in Originalqualität, aber nur mit Plus-Abo (Teaser) (14.12.2026, 05:06) https://www.heise.de/news/WhatsApp-erlaubt-Austausch-von-Fotos-in-Originalqualitaet-aber-nur-mit-Plus-Abo-11558871.html
+- kurz informiert (heise): Kurz informiert 14.12.2026 – früh – Beschreibung (14.12.2026, 05:30) https://kurzinformiert.podigee.io/3062-kurz-informiert-14-12-2026-fruh
+- KI-Update (heise) / 404 Media Podcast: keine neue Folge im Zeitfenster (–) https://kiupdate.podigee.io/feed/mp3 / https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Bad Ischl (47,71 N / 13,62 E): aktuell, 14.–16.12. (abgerufen 14.12.2026, 06:45) https://api.open-meteo.com/v1/forecast</description>
+      <itunes:summary>Schanis Morgenüberblick für Montag, 14. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Abendjournal um 18 (13.12.2026) – eigenes Transkript (erste 8–12 Min.) unbrauchbar, nicht verwertet; Frühjournal 14.12. um 06:40 noch nicht im Feed (13.12.2026, 18:26) https://sound.orf.at/podcast/oe1/oe1-journale/abendjournal-um-18-13122026
+- Thema des Tages (DER STANDARD): Explosion in Serbien: Was wir wissen – Beschreibung (14.12.2026, 05:30) https://themadestages.podigee.io/1991-explosion-in-serbien-was-wir-wissen-konstantin-flemig
+- Was jetzt? (ZEIT): G20: Wer bestimmt die neue Weltordnung? – Beschreibung (14.12.2026, 05:55) https://www.zeit.de/was-jetzt
+- DER STANDARD: Mindestens 39 Tote bei Erdbeben im Nordwesten Chinas (14.12.2026, 05:43) https://www.derstandard.at/story/3000000353994
+- DER STANDARD: Trump lädt nur 19 Länder zum G20-Gipfel ein, sehr wohl aber Russland (13.12.2026, 18:00) https://www.derstandard.at/story/3000000353726
+- DER STANDARD: Putin soll bei G20-Gipfel per Video zugeschaltet werden (Livebericht, RSS-Teaser) (14.12.2026, 06:01) https://www.derstandard.at/jetzt/livebericht/3000000353990
+- DER STANDARD: Verhandlungen über Bundesstaatsanwaltschaft für ÖVP gescheitert (13.12.2026, 20:47) https://www.derstandard.at/story/3000000353985
+- DER STANDARD: 89 Prozent der SPÖ-Wähler befürworten Bablers Abgang (14.12.2026, 05:00) https://www.derstandard.at/story/3000000351069
+- ZIB2-Podcast (ORF): Zu Gast: Erich Fenninger, Direktor Volkshilfe – Beschreibung (13.12.2026, 22:13) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-erich-fenninger-direktor-volkshilfe
+- Alles auf Aktien (WELT): Die 8 Aktien der Darts-WM und Euer Weg zur ersten Million – Beschreibung (Transkript unbrauchbar) (14.12.2026, 04:45) https://allesaufaktien.podigee.io/1774-die-8-aktien-der-darts-wm-und-euer-weg-zur-ersten-million
+- Ohne Aktien wird's schwer: Ferrari-Boot &amp; Kreuzfahrt-Gefahr aus China … – Beschreibung (14.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge im Zeitfenster (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise online: US-Medien: OpenAI verfehlt Umsatzziele und will schneller an die Börse (13.12.2026, 17:39) https://www.heise.de/news/US-Medien-OpenAI-verfehlt-Umsatzziele-und-will-schneller-an-die-Boerse-11558763.html
+- heise online: Quantencomputer: USA verschärfen Exportbedingungen (13.12.2026, 13:38) https://www.heise.de/news/Quantencomputer-USA-verschaerfen-Exportbedingungen-11558711.html
+- heise online: Kyiv 2027: Ukrainer baut Strategiespiel mit Claude Code (13.12.2026, 17:57) https://www.heise.de/news/Bei-Kyiv-2027-verteidigt-man-die-ukrainische-Hauptstadt-Spiel-entstand-mit-KI-11558753.html
+- heise online: WhatsApp erlaubt Austausch von Fotos in Originalqualität, aber nur mit Plus-Abo (Teaser) (14.12.2026, 05:06) https://www.heise.de/news/WhatsApp-erlaubt-Austausch-von-Fotos-in-Originalqualitaet-aber-nur-mit-Plus-Abo-11558871.html
+- kurz informiert (heise): Kurz informiert 14.12.2026 – früh – Beschreibung (14.12.2026, 05:30) https://kurzinformiert.podigee.io/3062-kurz-informiert-14-12-2026-fruh
+- KI-Update (heise) / 404 Media Podcast: keine neue Folge im Zeitfenster (–) https://kiupdate.podigee.io/feed/mp3 / https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Bad Ischl (47,71 N / 13,62 E): aktuell, 14.–16.12. (abgerufen 14.12.2026, 06:45) https://api.open-meteo.com/v1/forecast</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-14.mp3" length="3414068" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>341</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Sonntag, 13. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Sonntag, 13. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
