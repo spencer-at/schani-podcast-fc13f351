@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Mon, 14 Dec 2026 06:45:47 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:49:46 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,69 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Dienstag, 15. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Dienstag, 15. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (15.12.2026) – eigenes Transkript, stellenweise lückenhaft; KV-Verhandlungs-Passage unklar, nicht verwertet (15.12.2026, 06:16) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-15122026
+- Thema des Tages (DER STANDARD): Der Machtwechsel in Israel, erklärt – Beschreibung (15.12.2026, 05:30) https://themadestages.podigee.io/1990-der-machtwechsel-in-israel-erklart
+- DER STANDARD: Putin per Video bei G20-Gipfel … (RSS-Teaser) (14.12.2026, 16:51) https://www.derstandard.at/story/3000000354065
+- DER STANDARD: Mehrere Verletzte bei russischem Angriff auf Saporischschja (Livebericht, RSS-Teaser) (15.12.2026, 05:57) https://www.derstandard.at/jetzt/livebericht/3000000354176
+- DER STANDARD: Israel griff Hisbollah-Ziele im Osten des Libanon an (RSS-Teaser) (15.12.2026, 06:30) https://www.derstandard.at/story/3000000354194
+- DER STANDARD: Nordkorea kündigt Ausbau des Atomprogramms an (RSS-Teaser) (15.12.2026, 06:07) https://www.derstandard.at/story/3000000354192
+- DER STANDARD: „Das ist objektiv falsch“: Armin Wolf widerspricht Alma Zadić … (RSS-Teaser) (15.12.2026, 06:40) https://www.derstandard.at/story/3000000354190
+- ZIB2-Podcast (ORF): Zu Gast: Alma Zadić – Beschreibung (14.12.2026, 22:34) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-alma-zadi-justizsprecherin-die-gruenen
+- DER STANDARD: Hätte sich Österreich ohne diese eine Reform die Sparpakete sparen können? (RSS-Teaser) (15.12.2026, 05:00) https://www.derstandard.at/story/3000000354101
+- DER STANDARD: 12-Millionen-Euro-Klage: Republik darf Steuern der Signa Development behalten (RSS-Teaser) (15.12.2026, 06:43) https://www.derstandard.at/story/3000000354036
+- Alles auf Aktien (WELT): Zinsschlacht der Neobroker und der Allrounder-ETF für Edelmetalle – eigenes Transkript (Anfang), lückenhaft (15.12.2026, 04:45) https://allesaufaktien.podigee.io/1775-zinsschlacht-der-neobroker-und-der-allrounder-etf-fur-edelmetalle
+- Ohne Aktien wird's schwer: ETF-Special: Value &gt; Growth … Oracle-Zahlen – Beschreibung (15.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge im Zeitfenster (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise online: Design für die nächste Serie von Euro-Banknoten steht fest (RSS-Teaser) (14.12.2026, 22:23) https://www.heise.de/news/Design-fuer-die-naechste-Serie-von-Euro-Banknoten-steht-fest-11560691.html
+- heise online: 300 Server offline: Schlag gegen Ransomwarebande Akira (RSS-Teaser) (15.12.2026, 05:05) https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html
+- heise online: KI-Hardware: Nvidia plant Mietmodell … (RSS-Teaser) (14.12.2026, 17:36) https://www.heise.de/news/Mieten-statt-kaufen-Nvidia-aendert-Strategie-fuer-KI-Chips-11560141.html
+- heise online: AWS testet den Antwortturbo … / AWS sucht Schlupflöcher in den Regeln für KI-Agenten (RSS-Teaser) (14.12.2026, 15:07 / 12:33) https://www.heise.de/news/Trainium3SR-Graviton5-und-Nitro-v7-AWS-erweitert-Chip-und-Instanzpalette-11560083.html ; https://www.heise.de/news/AWS-sucht-Schlupfloecher-in-den-Regeln-fuer-KI-Agenten-11559764.html
+- heise online: Niederlage für Apple: Oberstes Gericht … / Apple klagt gegen Milliardenstrafe … (RSS-Teaser) (14.12.2026, 21:07 / 17:29) https://www.heise.de/news/Niederlage-fuer-Apple-Oberstes-Gericht-der-USA-lehnt-Einspruch-ab-11560645.html ; https://www.heise.de/news/Apple-vs-EU-Kommission-Gericht-verhandelt-ueber-1-84-Milliarden-Strafe-11560461.html
+- heise online: Fehlerhafte Firmware: Ältere Micron-SSDs … / Aus für GSM in Frankreich (RSS-Teaser) (14.12.2026, 17:32 / 15.12.2026, 05:44) https://www.heise.de/news/Fehlerhafte-Firmware-Aeltere-Micron-SSDs-quittieren-ohne-Update-den-Dienst-11560356.html ; https://www.heise.de/news/Aus-fuer-GSM-in-Frankreich-11560745.html
+- heise KI-Update: KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom – nur Titel (14.12.2026, 15:00) https://kiupdate.podigee.io/698-14-12-2026
+- heise kurz informiert: Kurz informiert 15.12.2026 – früh (Themen laut Beschreibung) (15.12.2026, 05:30) https://kurzinformiert.podigee.io/3064-kurz-informiert-14-12-2026-fruh
+- The 404 Media Podcast: Silicon Valley Dreams of Tech Fascism – Beschreibung (14.12.2026, 12:00) https://404media.co
+- Open-Meteo: Bad Ischl, aktuell + 15.–17.12.2026 (15.12.2026, 06:30) https://api.open-meteo.com/v1/forecast?latitude=47.71&amp;longitude=13.62</description>
+      <itunes:summary>Schanis Morgenüberblick für Dienstag, 15. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Frühjournal um 6 (15.12.2026) – eigenes Transkript, stellenweise lückenhaft; KV-Verhandlungs-Passage unklar, nicht verwertet (15.12.2026, 06:16) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-15122026
+- Thema des Tages (DER STANDARD): Der Machtwechsel in Israel, erklärt – Beschreibung (15.12.2026, 05:30) https://themadestages.podigee.io/1990-der-machtwechsel-in-israel-erklart
+- DER STANDARD: Putin per Video bei G20-Gipfel … (RSS-Teaser) (14.12.2026, 16:51) https://www.derstandard.at/story/3000000354065
+- DER STANDARD: Mehrere Verletzte bei russischem Angriff auf Saporischschja (Livebericht, RSS-Teaser) (15.12.2026, 05:57) https://www.derstandard.at/jetzt/livebericht/3000000354176
+- DER STANDARD: Israel griff Hisbollah-Ziele im Osten des Libanon an (RSS-Teaser) (15.12.2026, 06:30) https://www.derstandard.at/story/3000000354194
+- DER STANDARD: Nordkorea kündigt Ausbau des Atomprogramms an (RSS-Teaser) (15.12.2026, 06:07) https://www.derstandard.at/story/3000000354192
+- DER STANDARD: „Das ist objektiv falsch“: Armin Wolf widerspricht Alma Zadić … (RSS-Teaser) (15.12.2026, 06:40) https://www.derstandard.at/story/3000000354190
+- ZIB2-Podcast (ORF): Zu Gast: Alma Zadić – Beschreibung (14.12.2026, 22:34) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-alma-zadi-justizsprecherin-die-gruenen
+- DER STANDARD: Hätte sich Österreich ohne diese eine Reform die Sparpakete sparen können? (RSS-Teaser) (15.12.2026, 05:00) https://www.derstandard.at/story/3000000354101
+- DER STANDARD: 12-Millionen-Euro-Klage: Republik darf Steuern der Signa Development behalten (RSS-Teaser) (15.12.2026, 06:43) https://www.derstandard.at/story/3000000354036
+- Alles auf Aktien (WELT): Zinsschlacht der Neobroker und der Allrounder-ETF für Edelmetalle – eigenes Transkript (Anfang), lückenhaft (15.12.2026, 04:45) https://allesaufaktien.podigee.io/1775-zinsschlacht-der-neobroker-und-der-allrounder-etf-fur-edelmetalle
+- Ohne Aktien wird's schwer: ETF-Special: Value &gt; Growth … Oracle-Zahlen – Beschreibung (15.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: keine neue Folge im Zeitfenster (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise online: Design für die nächste Serie von Euro-Banknoten steht fest (RSS-Teaser) (14.12.2026, 22:23) https://www.heise.de/news/Design-fuer-die-naechste-Serie-von-Euro-Banknoten-steht-fest-11560691.html
+- heise online: 300 Server offline: Schlag gegen Ransomwarebande Akira (RSS-Teaser) (15.12.2026, 05:05) https://www.heise.de/news/300-Server-offline-Schlag-gegen-Ransomwarebande-Akira-11560735.html
+- heise online: KI-Hardware: Nvidia plant Mietmodell … (RSS-Teaser) (14.12.2026, 17:36) https://www.heise.de/news/Mieten-statt-kaufen-Nvidia-aendert-Strategie-fuer-KI-Chips-11560141.html
+- heise online: AWS testet den Antwortturbo … / AWS sucht Schlupflöcher in den Regeln für KI-Agenten (RSS-Teaser) (14.12.2026, 15:07 / 12:33) https://www.heise.de/news/Trainium3SR-Graviton5-und-Nitro-v7-AWS-erweitert-Chip-und-Instanzpalette-11560083.html ; https://www.heise.de/news/AWS-sucht-Schlupfloecher-in-den-Regeln-fuer-KI-Agenten-11559764.html
+- heise online: Niederlage für Apple: Oberstes Gericht … / Apple klagt gegen Milliardenstrafe … (RSS-Teaser) (14.12.2026, 21:07 / 17:29) https://www.heise.de/news/Niederlage-fuer-Apple-Oberstes-Gericht-der-USA-lehnt-Einspruch-ab-11560645.html ; https://www.heise.de/news/Apple-vs-EU-Kommission-Gericht-verhandelt-ueber-1-84-Milliarden-Strafe-11560461.html
+- heise online: Fehlerhafte Firmware: Ältere Micron-SSDs … / Aus für GSM in Frankreich (RSS-Teaser) (14.12.2026, 17:32 / 15.12.2026, 05:44) https://www.heise.de/news/Fehlerhafte-Firmware-Aeltere-Micron-SSDs-quittieren-ohne-Update-den-Dienst-11560356.html ; https://www.heise.de/news/Aus-fuer-GSM-in-Frankreich-11560745.html
+- heise KI-Update: KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom – nur Titel (14.12.2026, 15:00) https://kiupdate.podigee.io/698-14-12-2026
+- heise kurz informiert: Kurz informiert 15.12.2026 – früh (Themen laut Beschreibung) (15.12.2026, 05:30) https://kurzinformiert.podigee.io/3064-kurz-informiert-14-12-2026-fruh
+- The 404 Media Podcast: Silicon Valley Dreams of Tech Fascism – Beschreibung (14.12.2026, 12:00) https://404media.co
+- Open-Meteo: Bad Ischl, aktuell + 15.–17.12.2026 (15.12.2026, 06:30) https://api.open-meteo.com/v1/forecast?latitude=47.71&amp;longitude=13.62</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-15.mp3" length="4528974" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>453</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Montag, 14. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Montag, 14. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
