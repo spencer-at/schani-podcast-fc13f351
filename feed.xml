@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:49:46 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:17:26 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,51 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Mittwoch, 16. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Mittwoch, 16. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Journal um 5 (15.12.2026) – eigenes Transkript der ersten 15 Min. (15.12.2026, 17:19) https://sound.orf.at/podcast/oe1/oe1-journale/journal-um-5-15122026
+- ZIB2-Podcast (ORF): Zu Gast: Martin Stricker / Zu Gast: Monika Redlberger-Fritz (nur Beschreibung) (15.12.2026, 22:48/22:49) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-monika-redlberger-fritz
+- Thema des Tages (DER STANDARD): Die AfD regiert: und jetzt? – Pauline von Pezold (16.12.2026, 05:30) https://themadestages.podigee.io/1992-die-afd-regiert-und-jetzt-pauline-von-pezold
+- DER STANDARD (RSS): Trump beendet G20-Gipfel mit erneuter Ukraine-Kritik (16.12.2026, 05:44) https://www.derstandard.at/jetzt/livebericht/3000000354424/putin-soll-bei-g20-gipfel-per-video-zugeschaltet-werden
+- DER STANDARD (RSS): So will die AfD dem öffentlich-rechtlichen Rundfunk den Stecker ziehen (16.12.2026, 05:00) https://www.derstandard.at/story/3000000354211
+- DER STANDARD (RSS): Not, Frust und Gewalt vor dem Jahrestag der Protestwelle im Iran (16.12.2026, 05:00) https://www.derstandard.at/story/3000000353873
+- DER STANDARD (RSS): Causa Siegfried Wolf: Warum sprach das Gericht alle Angeklagten frei? (15.12.2026, 18:27) https://www.derstandard.at/story/3000000354225
+- DER STANDARD (RSS): Danke KI: Russisches Weltuntergangsradio ist in Wahrheit eine Anwesenheitsliste (16.12.2026, 05:00) https://www.derstandard.at/story/3000000354206
+- Alles auf Aktien (WELT): Dividenden-Champions für 2027 und der Avocado-Mythos der Gen Z – eigenes Transkript der ersten 13 Min. (16.12.2026, 04:45) https://allesaufaktien.podigee.io/1776-dividenden-champions-fur-2027-und-der-avocado-mythos-der-gen-z
+- Ohne Aktien wird's schwer: Versteckter KI-Boom bei Pharma-Forschern und Vermögensverwaltern … (Beschreibung) (16.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- kurz informiert (heise): Kurz informiert 16.12.2026 – früh (Artikel heise.de/-11561560, -11561470, -11561397, -11562073, -11562136) (16.12.2026, 05:30) https://kurzinformiert.podigee.io/3066-kurz-informiert-16-12-2026-fruh
+- KI-Update (heise): KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom (Begleitartikel heise.de/-11557891) (14.12.2026, 15:00) https://kiupdate.podigee.io/698-14-12-2026
+- 404 Media Podcast: Silicon Valley Dreams of Tech Fascism (Beschreibung) (14.12.2026, 12:00) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Vorhersage Bad Ischl (aktuell, 16.–18.12.) (abgerufen 16.12.2026, ca. 06:50) https://api.open-meteo.com/v1/forecast?latitude=47.711&amp;longitude=13.62</description>
+      <itunes:summary>Schanis Morgenüberblick für Mittwoch, 16. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum (Wiener Zeit)) Link
+- Ö1 Journale (ORF): Journal um 5 (15.12.2026) – eigenes Transkript der ersten 15 Min. (15.12.2026, 17:19) https://sound.orf.at/podcast/oe1/oe1-journale/journal-um-5-15122026
+- ZIB2-Podcast (ORF): Zu Gast: Martin Stricker / Zu Gast: Monika Redlberger-Fritz (nur Beschreibung) (15.12.2026, 22:48/22:49) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-monika-redlberger-fritz
+- Thema des Tages (DER STANDARD): Die AfD regiert: und jetzt? – Pauline von Pezold (16.12.2026, 05:30) https://themadestages.podigee.io/1992-die-afd-regiert-und-jetzt-pauline-von-pezold
+- DER STANDARD (RSS): Trump beendet G20-Gipfel mit erneuter Ukraine-Kritik (16.12.2026, 05:44) https://www.derstandard.at/jetzt/livebericht/3000000354424/putin-soll-bei-g20-gipfel-per-video-zugeschaltet-werden
+- DER STANDARD (RSS): So will die AfD dem öffentlich-rechtlichen Rundfunk den Stecker ziehen (16.12.2026, 05:00) https://www.derstandard.at/story/3000000354211
+- DER STANDARD (RSS): Not, Frust und Gewalt vor dem Jahrestag der Protestwelle im Iran (16.12.2026, 05:00) https://www.derstandard.at/story/3000000353873
+- DER STANDARD (RSS): Causa Siegfried Wolf: Warum sprach das Gericht alle Angeklagten frei? (15.12.2026, 18:27) https://www.derstandard.at/story/3000000354225
+- DER STANDARD (RSS): Danke KI: Russisches Weltuntergangsradio ist in Wahrheit eine Anwesenheitsliste (16.12.2026, 05:00) https://www.derstandard.at/story/3000000354206
+- Alles auf Aktien (WELT): Dividenden-Champions für 2027 und der Avocado-Mythos der Gen Z – eigenes Transkript der ersten 13 Min. (16.12.2026, 04:45) https://allesaufaktien.podigee.io/1776-dividenden-champions-fur-2027-und-der-avocado-mythos-der-gen-z
+- Ohne Aktien wird's schwer: Versteckter KI-Boom bei Pharma-Forschern und Vermögensverwaltern … (Beschreibung) (16.12.2026, 03:00) https://feeds.megaphone.fm/PDS3666998460
+- kurz informiert (heise): Kurz informiert 16.12.2026 – früh (Artikel heise.de/-11561560, -11561470, -11561397, -11562073, -11562136) (16.12.2026, 05:30) https://kurzinformiert.podigee.io/3066-kurz-informiert-16-12-2026-fruh
+- KI-Update (heise): KI-Update kompakt: GPT-6.3 Astra, Nano Banana 3, Claude Duet, Telekom (Begleitartikel heise.de/-11557891) (14.12.2026, 15:00) https://kiupdate.podigee.io/698-14-12-2026
+- 404 Media Podcast: Silicon Valley Dreams of Tech Fascism (Beschreibung) (14.12.2026, 12:00) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Vorhersage Bad Ischl (aktuell, 16.–18.12.) (abgerufen 16.12.2026, ca. 06:50) https://api.open-meteo.com/v1/forecast?latitude=47.711&amp;longitude=13.62</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-16.mp3" length="5588762" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>559</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Dienstag, 15. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Dienstag, 15. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
