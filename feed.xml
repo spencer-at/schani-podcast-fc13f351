@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:17:26 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:00:37 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,41 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Donnerstag, 17. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Donnerstag, 17. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale: Frühjournal um 6 (17.12.2026), selbst transkribiert (2026-12-17 06:19 CET) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-17122026
+- Der Standard – Thema des Tages: „Riege von Psychopathen“: G20-Gipfel entlarvt Trump – Sandra Navidi (2026-12-17 05:30 CET) https://themadestages.podigee.io/1994-fuhrungsriege-von-psychopathen-was-trumps-gipfel-der-weltmachte-entblosste-sandra-navidi
+- Alles auf Aktien: MSCI World als Geldautomat und die große Buba-Renten-Rechnung (erste 12 Min. transkribiert) (2026-12-17 04:45 CET) https://allesaufaktien.podigee.io/1777-msci-world-als-geldautomat-und-die-grosse-buba-renten-rechnung
+- Ohne Aktien wird's schwer: Buffetts Aktien-Checkliste. Wie wird Bitcoin gehackt? … (Shownotes) (2026-12-17 03:00 CET) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: One100: „Keiner, der beim Arzt anruft, will eigentlich mit einer KI reden“ (Shownotes) (2026-12-16 09:00 CET) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: KI-Update kompakt 16.12.2026 (Begleitartikel) (2026-12-16 15:00 CET) https://heise.de/-11561918
+- heise kurz informiert: 17.12.2026 – früh (verlinkte Artikel) (2026-12-17 05:30 CET) https://heise.de/-11563627, https://heise.de/-11563044, https://heise.de/-11563000, https://heise.de/-11563738
+- The 404 Media Podcast: Meta's Secret Plan to Destroy Millions of Books to Train AI (Shownotes) (2026-12-16 12:00 CET) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Bad Ischl, aktuell + 3 Tage (abgerufen 2026-12-17 06:45 CET) https://api.open-meteo.com</description>
+      <itunes:summary>Schanis Morgenüberblick für Donnerstag, 17. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale: Frühjournal um 6 (17.12.2026), selbst transkribiert (2026-12-17 06:19 CET) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-17122026
+- Der Standard – Thema des Tages: „Riege von Psychopathen“: G20-Gipfel entlarvt Trump – Sandra Navidi (2026-12-17 05:30 CET) https://themadestages.podigee.io/1994-fuhrungsriege-von-psychopathen-was-trumps-gipfel-der-weltmachte-entblosste-sandra-navidi
+- Alles auf Aktien: MSCI World als Geldautomat und die große Buba-Renten-Rechnung (erste 12 Min. transkribiert) (2026-12-17 04:45 CET) https://allesaufaktien.podigee.io/1777-msci-world-als-geldautomat-und-die-grosse-buba-renten-rechnung
+- Ohne Aktien wird's schwer: Buffetts Aktien-Checkliste. Wie wird Bitcoin gehackt? … (Shownotes) (2026-12-17 03:00 CET) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: One100: „Keiner, der beim Arzt anruft, will eigentlich mit einer KI reden“ (Shownotes) (2026-12-16 09:00 CET) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: KI-Update kompakt 16.12.2026 (Begleitartikel) (2026-12-16 15:00 CET) https://heise.de/-11561918
+- heise kurz informiert: 17.12.2026 – früh (verlinkte Artikel) (2026-12-17 05:30 CET) https://heise.de/-11563627, https://heise.de/-11563044, https://heise.de/-11563000, https://heise.de/-11563738
+- The 404 Media Podcast: Meta's Secret Plan to Destroy Millions of Books to Train AI (Shownotes) (2026-12-16 12:00 CET) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Bad Ischl, aktuell + 3 Tage (abgerufen 2026-12-17 06:45 CET) https://api.open-meteo.com</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-17.mp3" length="4384778" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>438</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Mittwoch, 16. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Mittwoch, 16. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
