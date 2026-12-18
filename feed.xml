@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:00:37 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:51:34 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,43 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Freitag, 18. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Freitag, 18. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale: Frühjournal um 6 (18.12.2026), selbst transkribiert (teilweise leicht lückenhaft; nur klar verständliche Meldungen verwendet) (2026-12-18 06:18 CET) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-18122026
+- Der Standard – Thema des Tages: Freimaurer: Ein Aussteiger packt aus (Peter Gnaiger) (2026-12-18 05:30 CET) https://themadestages.podigee.io/1993-freimaurer-ein-aussteiger-packt-aus
+- Alles auf Aktien: Zins-Wende für Sparer und Biotech als Anti-KI-Investment (erste 12 Min. transkribiert) (2026-12-18 04:45 CET) https://allesaufaktien.podigee.io/1778-zins-wende-fur-sparer-und-biotech-als-anti-ki-investment
+- Ohne Aktien wird's schwer: Anti-KI-Invest: Skigebiete mit Beef. KI-Comeback. Nike &amp; Micron. Monopol für Stimmrechte. (Shownotes) (2026-12-18 03:00 CET) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: „fonio ist für die KI-Welle, was Runtastic für Apps war“ – Wasner + Steinschaden #36 (Shownotes) (2026-12-18 05:30 CET) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: keine neue Folge seit 16.12.2026 (2026-12-16 15:00 CET) https://kiupdate.podigee.io/feed/mp3
+- The 404 Media Podcast: keine neue Folge seit 16.12.2026 (2026-12-16 12:00 CET) https://feeds.megaphone.fm/TBIEA2761282490
+- heise kurz informiert: 18.12.2026 – früh (verlinkte Artikel: TikTok-Strafe, Frankreich &amp; Social Media, Russland-Sanktionen, ESA-Pläne) (2026-12-18 05:30 CET) https://heise.de/-11564348, https://heise.de/-11564889, https://heise.de/-11564955, https://heise.de/-11564472
+- heise kurz informiert: 17.12.2026 – spät (verlinkte Artikel: Google KI-Strafe, Nvidia-Diebstahl) (2026-12-17 15:00 CET) https://heise.de/-11563762, https://heise.de/-11563806
+- Open-Meteo: Bad Ischl &amp; Salzburg, aktuell + 3 Tage (abgerufen 2026-12-18 06:45 CET) https://api.open-meteo.com</description>
+      <itunes:summary>Schanis Morgenüberblick für Freitag, 18. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale: Frühjournal um 6 (18.12.2026), selbst transkribiert (teilweise leicht lückenhaft; nur klar verständliche Meldungen verwendet) (2026-12-18 06:18 CET) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-18122026
+- Der Standard – Thema des Tages: Freimaurer: Ein Aussteiger packt aus (Peter Gnaiger) (2026-12-18 05:30 CET) https://themadestages.podigee.io/1993-freimaurer-ein-aussteiger-packt-aus
+- Alles auf Aktien: Zins-Wende für Sparer und Biotech als Anti-KI-Investment (erste 12 Min. transkribiert) (2026-12-18 04:45 CET) https://allesaufaktien.podigee.io/1778-zins-wende-fur-sparer-und-biotech-als-anti-ki-investment
+- Ohne Aktien wird's schwer: Anti-KI-Invest: Skigebiete mit Beef. KI-Comeback. Nike &amp; Micron. Monopol für Stimmrechte. (Shownotes) (2026-12-18 03:00 CET) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: „fonio ist für die KI-Welle, was Runtastic für Apps war“ – Wasner + Steinschaden #36 (Shownotes) (2026-12-18 05:30 CET) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: keine neue Folge seit 16.12.2026 (2026-12-16 15:00 CET) https://kiupdate.podigee.io/feed/mp3
+- The 404 Media Podcast: keine neue Folge seit 16.12.2026 (2026-12-16 12:00 CET) https://feeds.megaphone.fm/TBIEA2761282490
+- heise kurz informiert: 18.12.2026 – früh (verlinkte Artikel: TikTok-Strafe, Frankreich &amp; Social Media, Russland-Sanktionen, ESA-Pläne) (2026-12-18 05:30 CET) https://heise.de/-11564348, https://heise.de/-11564889, https://heise.de/-11564955, https://heise.de/-11564472
+- heise kurz informiert: 17.12.2026 – spät (verlinkte Artikel: Google KI-Strafe, Nvidia-Diebstahl) (2026-12-17 15:00 CET) https://heise.de/-11563762, https://heise.de/-11563806
+- Open-Meteo: Bad Ischl &amp; Salzburg, aktuell + 3 Tage (abgerufen 2026-12-18 06:45 CET) https://api.open-meteo.com</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-18.mp3" length="4330705" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>433</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Donnerstag, 17. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Donnerstag, 17. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
