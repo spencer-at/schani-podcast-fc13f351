@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:51:34 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 06:50:06 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,59 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Samstag, 19. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Samstag, 19. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge / Artikel (Datum (Zeitzone)) Link
+- Ö1 Journale: Abendjournal um 18 (18.12.2026) – Transkript (2026-12-18 18:37 CET) https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_fc5878f3e854409ead2829459cbc44c5.mp3
+- ORF.at: VfGH fordert Nachbesserung bei Messengerüberwachung (2026-12-18 10:53 CET) https://orf.at/stories/3451393/
+- ZIB2-Podcast: Zu Gast: Ernst Gödl, Klubobmann ÖVP (Messenger-Überwachung) (2026-12-18 22:30 CET) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-ernst-goedl-klubobmann-oevp
+- ORF.at: Frankreichs Regierung bringt Budget 2027 durch Parlament; Nvidia-Skandal: US-Sanktionen gegen zahlreiche Firmen (2026-12-19 CET) https://orf.at/
+- ZEIT „Was jetzt?“: AfD in Sachsen-Anhalt: Wann wird sparen politisch? (2026-12-19 05:55 CET) https://www.zeit.de/was-jetzt
+- Der Standard „Thema des Tages“: Keine neue Folge seit gestern (–) https://themadestages.podigee.io/feed/mp3
+- Ohne Aktien wird's schwer: FACC: Ihre Teile stecken in jedem A320. OAWS-Deep-Dive mit dem CFO (2026-12-19 03:00 CET) https://feeds.megaphone.fm/PDS3666998460
+- Alles auf Aktien: Podcast-Allstars, Vol. 2026 – ihre Aktien, Prognosen und Ängste (2026-12-19 04:45 CET) https://allesaufaktien.podigee.io/b1779-podcast-allstars-vol-2026-ihre-aktien-prognosen-und-angste
+- Trending Topics Tech Talk: Keine neue Folge seit gestern früh (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice (2026-12-18 15:00 CET) https://kiupdate.podigee.io/700-18-12-2026
+- heise kurz informiert: Kurz informiert 18.12.2026 – spät (Google-Suche, Meta &amp; Teenager, OVHcloud-Streik, Nvidia-Affäre, GTA 6) (2026-12-18 15:00 CET) https://kurzinformiert.podigee.io/3071-kurz-informiert-18-12-2026-spat
+- heise online: Google-Suche: Ohne Login nur noch 30 Treffer (2026-12-17 22:00 CET) https://heise.de/-11565280
+- heise online: Meta schränkt Instagram und Facebook für Teenager in den USA ein (2026-12-18 05:34 CET) https://heise.de/-11565370
+- heise online: Erstmals in der 27-jährigen Firmengeschichte: Streik bei OVHcloud in Frankreich (2026-12-18 07:46 CET) https://heise.de/-11565416
+- heise online: Auch Nvidia-Vorstand und US-Wächter für Tech-Exporte sollen im US-Senat aussagen (2026-12-18 05:01 CET) https://heise.de/-11565376
+- heise online: „GTA 6“ ist der umsatzstärkste Spiele-Launch der US-Geschichte (2026-12-18 08:23 CET) https://heise.de/-11565440
+- The 404 Media Podcast: Keine neue Folge in den letzten 48 Stunden (–) https://feeds.megaphone.fm/TBIEA2761282490
+- wttr.in: Wettervorhersage Bad Ischl &amp; Salzburg (aktuell, 19.–21.12.2026) (2026-12-19 06:45 CET) https://wttr.in/Bad+Ischl?format=j1</description>
+      <itunes:summary>Schanis Morgenüberblick für Samstag, 19. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge / Artikel (Datum (Zeitzone)) Link
+- Ö1 Journale: Abendjournal um 18 (18.12.2026) – Transkript (2026-12-18 18:37 CET) https://podcast.orf.at/podcast/oe1/oe1_journale/items/di_oe1_journale_da1_fc5878f3e854409ead2829459cbc44c5.mp3
+- ORF.at: VfGH fordert Nachbesserung bei Messengerüberwachung (2026-12-18 10:53 CET) https://orf.at/stories/3451393/
+- ZIB2-Podcast: Zu Gast: Ernst Gödl, Klubobmann ÖVP (Messenger-Überwachung) (2026-12-18 22:30 CET) https://sound.orf.at/podcast/tv/zib2-podcast/zu-gast-ernst-goedl-klubobmann-oevp
+- ORF.at: Frankreichs Regierung bringt Budget 2027 durch Parlament; Nvidia-Skandal: US-Sanktionen gegen zahlreiche Firmen (2026-12-19 CET) https://orf.at/
+- ZEIT „Was jetzt?“: AfD in Sachsen-Anhalt: Wann wird sparen politisch? (2026-12-19 05:55 CET) https://www.zeit.de/was-jetzt
+- Der Standard „Thema des Tages“: Keine neue Folge seit gestern (–) https://themadestages.podigee.io/feed/mp3
+- Ohne Aktien wird's schwer: FACC: Ihre Teile stecken in jedem A320. OAWS-Deep-Dive mit dem CFO (2026-12-19 03:00 CET) https://feeds.megaphone.fm/PDS3666998460
+- Alles auf Aktien: Podcast-Allstars, Vol. 2026 – ihre Aktien, Prognosen und Ängste (2026-12-19 04:45 CET) https://allesaufaktien.podigee.io/b1779-podcast-allstars-vol-2026-ihre-aktien-prognosen-und-angste
+- Trending Topics Tech Talk: Keine neue Folge seit gestern früh (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice (2026-12-18 15:00 CET) https://kiupdate.podigee.io/700-18-12-2026
+- heise kurz informiert: Kurz informiert 18.12.2026 – spät (Google-Suche, Meta &amp; Teenager, OVHcloud-Streik, Nvidia-Affäre, GTA 6) (2026-12-18 15:00 CET) https://kurzinformiert.podigee.io/3071-kurz-informiert-18-12-2026-spat
+- heise online: Google-Suche: Ohne Login nur noch 30 Treffer (2026-12-17 22:00 CET) https://heise.de/-11565280
+- heise online: Meta schränkt Instagram und Facebook für Teenager in den USA ein (2026-12-18 05:34 CET) https://heise.de/-11565370
+- heise online: Erstmals in der 27-jährigen Firmengeschichte: Streik bei OVHcloud in Frankreich (2026-12-18 07:46 CET) https://heise.de/-11565416
+- heise online: Auch Nvidia-Vorstand und US-Wächter für Tech-Exporte sollen im US-Senat aussagen (2026-12-18 05:01 CET) https://heise.de/-11565376
+- heise online: „GTA 6“ ist der umsatzstärkste Spiele-Launch der US-Geschichte (2026-12-18 08:23 CET) https://heise.de/-11565440
+- The 404 Media Podcast: Keine neue Folge in den letzten 48 Stunden (–) https://feeds.megaphone.fm/TBIEA2761282490
+- wttr.in: Wettervorhersage Bad Ischl &amp; Salzburg (aktuell, 19.–21.12.2026) (2026-12-19 06:45 CET) https://wttr.in/Bad+Ischl?format=j1</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-19.mp3" length="3842999" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>384</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Freitag, 18. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Freitag, 18. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
