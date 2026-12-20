@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Sat, 19 Dec 2026 06:50:06 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:51:52 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,53 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Sonntag, 20. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Sonntag, 20. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge / Artikel (Datum (Zeitzone)) Link
+- Ö1 Journale: Mittagsjournal (19.12.2026) – Transkript der ersten 6 Minuten (Rinder-Tuberkulose Vorarlberg, U-Ausschuss, Trump &amp; Südkorea) (2026-12-19 13:20 CET) https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-19122026
+- ORF.at: Explosion in Serbien: US-Geheimdienste verdächtigen Moskau (2026-12-19 23:13 CET) https://orf.at/stories/3451540/
+- ORF.at: Schmuggelballons trafen Ryanair-Flugzeug in Litauen (2026-12-19 18:01 CET) https://orf.at/stories/3451528/
+- ZEIT „Was jetzt?“: »Wer krank ist, ist krank« – gilt das bald nicht mehr? (2026-12-20 05:55 CET) https://www.zeit.de/was-jetzt
+- Der Standard „Thema des Tages“: Keine neue Folge am Sonntag (–) https://themadestages.podigee.io/feed/mp3
+- Alles auf Aktien: Vom Erfinder zum Verkäufer – die Thesen des AVD-Architekten (Transkript &amp; Shownotes) (2026-12-20 04:45 CET) https://allesaufaktien.podigee.io/b1780-vom-erfinder-zum-verkaufer-die-thesen-des-avd-architekten
+- Ohne Aktien wird's schwer: Keine neue Folge am Sonntag (–) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: Keine neue Folge in den letzten 48 Stunden (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: Keine neue Folge seit Freitag (–) https://kiupdate.podigee.io/feed/mp3
+- heise kurz informiert: Keine neue Folge seit Freitag (–) https://proxyfeed.svmaudio.com/feeds/heise/kurz-informiert
+- The 404 Media Podcast: Keine neue Folge in den letzten 48 Stunden (–) https://feeds.megaphone.fm/TBIEA2761282490
+- CyberWire Daily: The RAT is out of the bag. [Research Saturday] (Varonis Threat Labs: StealC / Stadia) (2026-12-19 09:00 CET) https://thecyberwire.com/podcasts/research-saturday/454/notes
+- heise online: Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall (2026-12-19 12:49 CET) https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html
+- heise online: Node.js 26.15.1 wird zum kritischen Sicherheitsupdate (2026-12-19 13:51 CET) https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html
+- Open-Meteo: Wettervorhersage Bad Ischl &amp; Salzburg (aktuell, 20.–22.12.2026) (2026-12-20 06:45 CET) https://api.open-meteo.com/v1/forecast?latitude=47.7111&amp;longitude=13.6209</description>
+      <itunes:summary>Schanis Morgenüberblick für Sonntag, 20. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge / Artikel (Datum (Zeitzone)) Link
+- Ö1 Journale: Mittagsjournal (19.12.2026) – Transkript der ersten 6 Minuten (Rinder-Tuberkulose Vorarlberg, U-Ausschuss, Trump &amp; Südkorea) (2026-12-19 13:20 CET) https://sound.orf.at/podcast/oe1/oe1-journale/mittagsjournal-19122026
+- ORF.at: Explosion in Serbien: US-Geheimdienste verdächtigen Moskau (2026-12-19 23:13 CET) https://orf.at/stories/3451540/
+- ORF.at: Schmuggelballons trafen Ryanair-Flugzeug in Litauen (2026-12-19 18:01 CET) https://orf.at/stories/3451528/
+- ZEIT „Was jetzt?“: »Wer krank ist, ist krank« – gilt das bald nicht mehr? (2026-12-20 05:55 CET) https://www.zeit.de/was-jetzt
+- Der Standard „Thema des Tages“: Keine neue Folge am Sonntag (–) https://themadestages.podigee.io/feed/mp3
+- Alles auf Aktien: Vom Erfinder zum Verkäufer – die Thesen des AVD-Architekten (Transkript &amp; Shownotes) (2026-12-20 04:45 CET) https://allesaufaktien.podigee.io/b1780-vom-erfinder-zum-verkaufer-die-thesen-des-avd-architekten
+- Ohne Aktien wird's schwer: Keine neue Folge am Sonntag (–) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Tech Talk: Keine neue Folge in den letzten 48 Stunden (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise KI-Update: Keine neue Folge seit Freitag (–) https://kiupdate.podigee.io/feed/mp3
+- heise kurz informiert: Keine neue Folge seit Freitag (–) https://proxyfeed.svmaudio.com/feeds/heise/kurz-informiert
+- The 404 Media Podcast: Keine neue Folge in den letzten 48 Stunden (–) https://feeds.megaphone.fm/TBIEA2761282490
+- CyberWire Daily: The RAT is out of the bag. [Research Saturday] (Varonis Threat Labs: StealC / Stadia) (2026-12-19 09:00 CET) https://thecyberwire.com/podcasts/research-saturday/454/notes
+- heise online: Shelly Cloud: Rücksetzen der Zugangsdaten nach Cybervorfall (2026-12-19 12:49 CET) https://www.heise.de/news/Shelly-Cloud-Ruecksetzen-der-Zugangsdaten-nach-Cybervorfall-11566942.html
+- heise online: Node.js 26.15.1 wird zum kritischen Sicherheitsupdate (2026-12-19 13:51 CET) https://www.heise.de/news/Node-js-26-15-1-schliesst-kritische-Sicherheitsluecke-11566952.html
+- Open-Meteo: Wettervorhersage Bad Ischl &amp; Salzburg (aktuell, 20.–22.12.2026) (2026-12-20 06:45 CET) https://api.open-meteo.com/v1/forecast?latitude=47.7111&amp;longitude=13.6209</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-20.mp3" length="4133219" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>413</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Samstag, 19. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Samstag, 19. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
