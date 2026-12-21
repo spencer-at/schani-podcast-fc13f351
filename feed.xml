@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:51:52 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:57:33 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,47 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Montag, 21. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Montag, 21. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge / Artikel (Datum (mit Zeitzone)) Link
+- Ö1 Journale: Frühjournal um 6 (21.12.2026) (transkribiert) (2026-12-21 06:19 CET) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-21122026
+- Der Standard – Thema des Tages: "Europa darf kein Opfer sein": Wie Trump uns geweckt hat \ (Karl-Theodor zu Guttenberg) 2026-12-21 05:30 CET
+- Alles auf Aktien: Disneys Doomsday-Risiko und die 5 Tech-Favoriten von Dan Ives (transkribiert) (2026-12-21 04:45 CET) https://allesaufaktien.podigee.io/1779-disneys-doomsday-risiko-und-die-5-tech-favoriten-von-dan-ives
+- Ohne Aktien wird's schwer: Anthropic &amp; Cybersecurity pushen Börse. Textil-Gefahr, Indien-Push, MTU-Deal &amp; Kreuzfahrt-Boom (2026-12-21 03:00 CET) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Talk: „Wenn man wirkliches Wachstumskapital braucht, gibt es keinen Weg um die Börse herum“ (2026-12-21 05:00 CET) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise online – kurz informiert: Kurz informiert 21.12.2026 – früh (2026-12-21 05:30 CET) https://kurzinformiert.podigee.io/3072-kurz-informiert-21-12-2026-fruh
+- heise online: LLMs aus Europa: Mistral ist mit beeindruckenden Modellen wieder da (2026-12-18 15:28 CET) https://heise.de/-11565950
+- heise online: Nvidia-Affäre: USA bereiten Anklage gegen Alice Huang vor (2026-12-19 12:56 CET) https://heise.de/-11566956
+- heise online: Samsung: Gehaltsstopp für 600 Manager nach Verlusten (2026-12-20 13:40 CET) https://heise.de/-11567208
+- heise online: Influencer müssen Hunderttausende Euro Steuern nachzahlen (2026-12-19 17:39 CET) https://heise.de/-11567032
+- heise online: Wero übertrifft Erwartungen: Mehr Nutzer und Ausbau in Europa (2026-12-20 15:48 CET) https://heise.de/-11567284
+- Open-Meteo: Wettervorhersage Bad Ischl (47.7111, 13.6228) &amp; Salzburg (47.8095, 13.0550) (2026-12-21 06:30 CET) https://api.open-meteo.com/v1/forecast</description>
+      <itunes:summary>Schanis Morgenüberblick für Montag, 21. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge / Artikel (Datum (mit Zeitzone)) Link
+- Ö1 Journale: Frühjournal um 6 (21.12.2026) (transkribiert) (2026-12-21 06:19 CET) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-21122026
+- Der Standard – Thema des Tages: "Europa darf kein Opfer sein": Wie Trump uns geweckt hat \ (Karl-Theodor zu Guttenberg) 2026-12-21 05:30 CET
+- Alles auf Aktien: Disneys Doomsday-Risiko und die 5 Tech-Favoriten von Dan Ives (transkribiert) (2026-12-21 04:45 CET) https://allesaufaktien.podigee.io/1779-disneys-doomsday-risiko-und-die-5-tech-favoriten-von-dan-ives
+- Ohne Aktien wird's schwer: Anthropic &amp; Cybersecurity pushen Börse. Textil-Gefahr, Indien-Push, MTU-Deal &amp; Kreuzfahrt-Boom (2026-12-21 03:00 CET) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Talk: „Wenn man wirkliches Wachstumskapital braucht, gibt es keinen Weg um die Börse herum“ (2026-12-21 05:00 CET) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise online – kurz informiert: Kurz informiert 21.12.2026 – früh (2026-12-21 05:30 CET) https://kurzinformiert.podigee.io/3072-kurz-informiert-21-12-2026-fruh
+- heise online: LLMs aus Europa: Mistral ist mit beeindruckenden Modellen wieder da (2026-12-18 15:28 CET) https://heise.de/-11565950
+- heise online: Nvidia-Affäre: USA bereiten Anklage gegen Alice Huang vor (2026-12-19 12:56 CET) https://heise.de/-11566956
+- heise online: Samsung: Gehaltsstopp für 600 Manager nach Verlusten (2026-12-20 13:40 CET) https://heise.de/-11567208
+- heise online: Influencer müssen Hunderttausende Euro Steuern nachzahlen (2026-12-19 17:39 CET) https://heise.de/-11567032
+- heise online: Wero übertrifft Erwartungen: Mehr Nutzer und Ausbau in Europa (2026-12-20 15:48 CET) https://heise.de/-11567284
+- Open-Meteo: Wettervorhersage Bad Ischl (47.7111, 13.6228) &amp; Salzburg (47.8095, 13.0550) (2026-12-21 06:30 CET) https://api.open-meteo.com/v1/forecast</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-21.mp3" length="4107096" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>411</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Sonntag, 20. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Sonntag, 20. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
