@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:57:33 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:55:08 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,49 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Dienstag, 22. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Dienstag, 22. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge / Artikel (Datum (Zeitzone)) Link
+- Ö1 Journale (transkribiert): Frühjournal um 6 (22.12.2026) (2026-12-22 06:19 CET) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-22122026
+- Der Standard – Thema des Tages: Trumps USA: Ein Paradies für Hochstapler \ (Sandra Navidi) 2026-12-22 05:30 CET
+- Alles auf Aktien (transkribiert): Der Börsenprognose-Check für 2027 und die Entdeckung auf der A24 (2026-12-22 04:45 CET) https://allesaufaktien.podigee.io/1780-der-borsenprognose-check-fur-2027-und-die-entdeckung-auf-der-a24
+- Ohne Aktien wird's schwer: Beste Luxus-Aktie in 2026. Bestes Börsenland. Anthropic fällt, Berkshire kauft (2026-12-22 03:00 CET) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Talk: EU Inc stirbt, Mistral kauft zu: Unsere Predictions für 2027 (2026-12-22 05:30 CET) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise online – KI-Update: KI-Update kompakt: Mistral, Datenschutz, Claude Conjectures, Code-Diebstahl (2026-12-21 15:00 CET) https://kiupdate.podigee.io/701-21-12-2026 (Begleitartikel: https://heise.de/-11566133)
+- heise online – kurz informiert: Kurz informiert 22.12.2026 – früh (2026-12-22 05:30 CET) https://kurzinformiert.podigee.io/3074-kurz-informiert-22-12-2026-fruh
+- heise online: FISA Section 702: US-Senat verlängert umstrittenes NSA-Überwachungsgesetz (2026-12-21 18:08 CET) https://heise.de/-11568668
+- heise online: Wettbewerb: EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face (2026-12-21 16:50 CET) https://heise.de/-11568524
+- heise online: Zweifel an OpenAIs Bonität: Kreditgeber fordern schnellere Rückzahlung (2026-12-21 15:43 CET) https://heise.de/-11568398
+- heise online: EZB-Bankenaufsicht rät wegen Cyberangriffen zu einem Bargeldvorrat (2026-12-21 18:55 CET) https://heise.de/-11568676
+- The 404 Media Podcast: The Sneaky Malware Everyone Needs to Worry About (2026-12-21 12:00 CET) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Wettervorhersage Bad Ischl &amp; Salzburg (22.–24.12.2026) (2026-12-22 06:45 CET) https://api.open-meteo.com/v1/forecast</description>
+      <itunes:summary>Schanis Morgenüberblick für Dienstag, 22. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge / Artikel (Datum (Zeitzone)) Link
+- Ö1 Journale (transkribiert): Frühjournal um 6 (22.12.2026) (2026-12-22 06:19 CET) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-22122026
+- Der Standard – Thema des Tages: Trumps USA: Ein Paradies für Hochstapler \ (Sandra Navidi) 2026-12-22 05:30 CET
+- Alles auf Aktien (transkribiert): Der Börsenprognose-Check für 2027 und die Entdeckung auf der A24 (2026-12-22 04:45 CET) https://allesaufaktien.podigee.io/1780-der-borsenprognose-check-fur-2027-und-die-entdeckung-auf-der-a24
+- Ohne Aktien wird's schwer: Beste Luxus-Aktie in 2026. Bestes Börsenland. Anthropic fällt, Berkshire kauft (2026-12-22 03:00 CET) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Talk: EU Inc stirbt, Mistral kauft zu: Unsere Predictions für 2027 (2026-12-22 05:30 CET) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise online – KI-Update: KI-Update kompakt: Mistral, Datenschutz, Claude Conjectures, Code-Diebstahl (2026-12-21 15:00 CET) https://kiupdate.podigee.io/701-21-12-2026 (Begleitartikel: https://heise.de/-11566133)
+- heise online – kurz informiert: Kurz informiert 22.12.2026 – früh (2026-12-22 05:30 CET) https://kurzinformiert.podigee.io/3074-kurz-informiert-22-12-2026-fruh
+- heise online: FISA Section 702: US-Senat verlängert umstrittenes NSA-Überwachungsgesetz (2026-12-21 18:08 CET) https://heise.de/-11568668
+- heise online: Wettbewerb: EU-Kommission prüft Nvidias Milliardenübernahme von Hugging Face (2026-12-21 16:50 CET) https://heise.de/-11568524
+- heise online: Zweifel an OpenAIs Bonität: Kreditgeber fordern schnellere Rückzahlung (2026-12-21 15:43 CET) https://heise.de/-11568398
+- heise online: EZB-Bankenaufsicht rät wegen Cyberangriffen zu einem Bargeldvorrat (2026-12-21 18:55 CET) https://heise.de/-11568676
+- The 404 Media Podcast: The Sneaky Malware Everyone Needs to Worry About (2026-12-21 12:00 CET) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Wettervorhersage Bad Ischl &amp; Salzburg (22.–24.12.2026) (2026-12-22 06:45 CET) https://api.open-meteo.com/v1/forecast</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-22.mp3" length="4555880" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>456</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Montag, 21. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Montag, 21. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
