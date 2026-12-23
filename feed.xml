@@ -6,7 +6,7 @@
     <atom:link href="https://spencer-at.github.io/schani-podcast-fc13f351/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Privater Morgenüberblick für Wolfgang: Österreich und die Welt, Finanzen, Tech und KI. Nicht öffentlich gelistet.</description>
     <language>de-at</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:55:08 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:01:06 +0100</lastBuildDate>
     <itunes:author>Schani</itunes:author>
     <itunes:owner><itunes:name>Schani</itunes:name></itunes:owner>
     <itunes:image href="https://spencer-at.github.io/schani-podcast-fc13f351/cover.jpg"/>
@@ -15,6 +15,41 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Mittwoch, 23. Dezember 2026</title>
+      <description>Schanis Morgenüberblick für Mittwoch, 23. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale: Frühjournal um 6 (23.12.2026), eigenes Transkript (Whisper small, lückenhaft) (2026-12-23 06:19 CET) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-23122026
+- Der Standard – Thema des Tages: „Wird noch gefährlicher“: Ex-Bild-Chef warnt vor Trump &amp; Putin, Kai Diekmann (Transkript erste 8 Min.) (2026-12-23 05:30 CET) https://themadestages.podigee.io/1999-er-wird-jetzt-noch-gefahrlicher-ex-bild-chef-uber-trump-putin-afd-kai-diekmann
+- Alles auf Aktien: Die Dimension der SpaceX-Sensation und 3 Wichtel-Aktien für 2027 (Transkript erste 8 Min.) (2026-12-23 04:45 CET) https://allesaufaktien.podigee.io
+- Ohne Aktien wird's schwer: US-Politik versenkt Chip-Aktien … SAP-Deal &amp; OpenAI gegen Cadence (Transkript erste 8 Min.) (2026-12-23 03:00 CET) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Talk: keine neue Folge (letzte 22.12., gestern behandelt) (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise kurz informiert: 22.12. spät + 23.12. früh; Artikel heise.de/-11568900, -11569526, -11569030, -11568892, -11568904, -11569793, -11568896 (2026-12-22/23 CET) https://kurzinformiert.podigee.io
+- heise KI-Update: keine neue Folge (21.12., gestern behandelt) (–) https://kiupdate.podigee.io
+- 404 Media Podcast: keine neue Folge (21.12., gestern behandelt) (–) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Prognose Bad Ischl, abgerufen 23.12.2026 06:45 CET (2026-12-23) https://api.open-meteo.com</description>
+      <itunes:summary>Schanis Morgenüberblick für Mittwoch, 23. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
+
+Quellen:
+- Quelle: Folge/Artikel (Datum) Link
+- Ö1 Journale: Frühjournal um 6 (23.12.2026), eigenes Transkript (Whisper small, lückenhaft) (2026-12-23 06:19 CET) https://sound.orf.at/podcast/oe1/oe1-journale/fruehjournal-um-6-23122026
+- Der Standard – Thema des Tages: „Wird noch gefährlicher“: Ex-Bild-Chef warnt vor Trump &amp; Putin, Kai Diekmann (Transkript erste 8 Min.) (2026-12-23 05:30 CET) https://themadestages.podigee.io/1999-er-wird-jetzt-noch-gefahrlicher-ex-bild-chef-uber-trump-putin-afd-kai-diekmann
+- Alles auf Aktien: Die Dimension der SpaceX-Sensation und 3 Wichtel-Aktien für 2027 (Transkript erste 8 Min.) (2026-12-23 04:45 CET) https://allesaufaktien.podigee.io
+- Ohne Aktien wird's schwer: US-Politik versenkt Chip-Aktien … SAP-Deal &amp; OpenAI gegen Cadence (Transkript erste 8 Min.) (2026-12-23 03:00 CET) https://feeds.megaphone.fm/PDS3666998460
+- Trending Topics Talk: keine neue Folge (letzte 22.12., gestern behandelt) (–) https://api.riverside.com/hosting/uw69nfsF.rss
+- heise kurz informiert: 22.12. spät + 23.12. früh; Artikel heise.de/-11568900, -11569526, -11569030, -11568892, -11568904, -11569793, -11568896 (2026-12-22/23 CET) https://kurzinformiert.podigee.io
+- heise KI-Update: keine neue Folge (21.12., gestern behandelt) (–) https://kiupdate.podigee.io
+- 404 Media Podcast: keine neue Folge (21.12., gestern behandelt) (–) https://feeds.megaphone.fm/TBIEA2761282490
+- Open-Meteo: Prognose Bad Ischl, abgerufen 23.12.2026 06:45 CET (2026-12-23) https://api.open-meteo.com</itunes:summary>
+      <enclosure url="https://spencer-at.github.io/schani-podcast-fc13f351/episodes/2026-12-23.mp3" length="2854786" type="audio/mpeg"/>
+      <guid isPermaLink="false">schani-podcast-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 +0100</pubDate>
+      <itunes:duration>285</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>Dienstag, 22. Dezember 2026</title>
       <description>Schanis Morgenüberblick für Dienstag, 22. Dezember 2026: erst Österreich und die Welt, dann Finanzen, dann Tech und KI. Gekürzt und nacherzählt aus echten Podcast-Folgen, nichts dazugedichtet. Keine Anlageempfehlung.
